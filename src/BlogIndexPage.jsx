@@ -1,8 +1,10 @@
 import appIcon from "./assets/ekto.png";
 import { liveTranslationGuide } from "./content/live-translation-guide.js";
+import { languagePairArticlesFor } from "./content/language-pair-articles.js";
 
 const articles = [
   liveTranslationGuide.en,
+  ...languagePairArticlesFor("en"),
   {
     title: "How to Practice English with Korean-to-English Live Translation",
     description:
@@ -71,6 +73,7 @@ function BlogIndexPage() {
             <a href="/ja/blog/" lang="ja" className="font-semibold text-blue-700 underline underline-offset-4">日本語</a>
             <a href="/ko/blog/" lang="ko" className="font-semibold text-blue-700 underline underline-offset-4">한국어</a>
             <a href="/es/blog/" lang="es" className="font-semibold text-blue-700 underline underline-offset-4">Español</a>
+            <a href="/vi/blog/" lang="vi" className="font-semibold text-blue-700 underline underline-offset-4">Tiếng Việt</a>
           </nav>
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-blue-700 mb-4">
             Blog

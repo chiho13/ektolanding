@@ -5,9 +5,9 @@ import { locales, getLocale, getLocaleFromPath, isLandingPath, articleSlugs, get
 import { translations, getTranslation, validateTranslations } from "../src/i18n/translations.js";
 import { escapeHtml, localizeHtml, renderSeo } from "../src/i18n/seo.js";
 
-test("all 13 locales have unique URLs, correct language variants and explicit URL resolution", () => {
-  assert.equal(locales.length, 13);
-  assert.equal(new Set(locales.map((locale) => locale.path)).size, 13);
+test("all 14 locales have unique URLs, correct language variants and explicit URL resolution", () => {
+  assert.equal(locales.length, 14);
+  assert.equal(new Set(locales.map((locale) => locale.path)).size, 14);
   for (const locale of locales) {
     for (const path of [locale.path, `${locale.path}index.html`, ...(locale.code === "en" ? [] : [locale.path.slice(0, -1)])]) {
       assert.equal(getLocaleFromPath(path).code, locale.code);
@@ -55,6 +55,8 @@ test("article links prefer only the translations that actually exist", () => {
   assert.equal(getArticlePath("ja", articleSlugs[0]), `/ja/blog/${articleSlugs[0]}/`);
   assert.equal(getArticlePath("ko", articleSlugs[0]), `/blog/${articleSlugs[0]}/`);
   assert.equal(getArticlePath("ko", articleSlugs[2]), `/ko/blog/${articleSlugs[2]}/`);
+  assert.equal(getArticlePath("vi", articleSlugs[3]), `/vi/blog/${articleSlugs[3]}/`);
+  assert.equal(getArticlePath("vi", articleSlugs[4]), `/blog/${articleSlugs[4]}/`);
 });
 
 test("every locale has reciprocal alternates, self canonical, social metadata and localized FAQ schema", () => {
@@ -65,7 +67,7 @@ test("every locale has reciprocal alternates, self canonical, social metadata an
     assert.ok(html.includes(`<title>${escapeHtml(t.seoTitle)}</title>`));
     assert.ok(html.includes(`property="og:locale" content="${locale.ogLocale}"`));
     assert.ok(html.includes(`name="twitter:url" content="${SITE_URL}${locale.path}"`));
-    assert.equal([...html.matchAll(/hreflang=/g)].length, 14);
+    assert.equal([...html.matchAll(/hreflang=/g)].length, 15);
     for (const alternate of locales) {
       assert.ok(html.includes(`hreflang="${alternate.lang}" href="${SITE_URL}${alternate.path}"`));
     }

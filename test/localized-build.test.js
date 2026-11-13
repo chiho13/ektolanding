@@ -17,7 +17,7 @@ test("built locale pages contain complete visible content, SEO, working internal
     assert.ok(html.includes(`<html lang="${locale.lang}">`));
     assert.ok(html.includes(`<title>${escapeHtml(t.seoTitle)}</title>`));
     assert.ok(html.includes(`<link rel="canonical" href="${SITE_URL}${locale.path}"`));
-    assert.equal([...html.matchAll(/hreflang=/g)].length, 14);
+    assert.equal([...html.matchAll(/hreflang=/g)].length, 15);
     const body = decode(html.slice(html.indexOf("<body>")));
     assert.equal([...body.matchAll(/<h1\b/g)].length, 1);
     assert.ok(body.includes(t.heroTitle));
@@ -36,7 +36,7 @@ test("built locale pages contain complete visible content, SEO, working internal
     assert.ok(sitemap.includes(`<loc>${sitemapOrigin}${locale.path}</loc>`));
     assert.equal(html.includes('id="root"></div>'), false);
   }
-  for (const path of ["/for-event-organizers/", "/ja/blog/", "/ko/blog/", "/es/blog/", "/es/blog/como-entender-clases-y-reuniones-de-trabajo-en-ingles/", "/es/blog/traductor-de-conversaciones-en-tiempo-real/", "/blog/"]) {
+  for (const path of ["/for-event-organizers/", "/ja/blog/", "/ko/blog/", "/es/blog/", "/vi/blog/", ...articleSlugs.slice(0, 4).map((slug) => `/vi/blog/${slug}/`), "/es/blog/como-entender-clases-y-reuniones-de-trabajo-en-ingles/", "/es/blog/traductor-de-conversaciones-en-tiempo-real/", "/blog/"]) {
     const html = readFileSync(`dist${path}index.html`, "utf8");
     assert.ok(html.includes(`<link rel="canonical" href="${SITE_URL}${path}"`));
     assert.equal(html.includes("landing-language-menu"), false);
@@ -46,13 +46,42 @@ test("built locale pages contain complete visible content, SEO, working internal
   assert.ok(readFileSync("vercel.json", "utf8").includes('"source": "/live/:code"'));
 });
 
-test("the iPhone translation guide is prerendered and discoverable in all four blog languages", { skip: !built && "Run npm run build first" }, () => {
+test("language-pair articles are prerendered with reciprocal alternates and linked from their blogs", { skip: !built && "Run npm run build first" }, async () => {
+  const { languagePairArticles } = await import("../src/content/language-pair-articles.js");
+  const sitemap = readFileSync("dist/sitemap.xml", "utf8");
+  assert.equal(languagePairArticles.length, 6);
+  for (const article of languagePairArticles) {
+    const [head, body] = readFileSync(`dist${article.href}index.html`, "utf8").split("<body>");
+    assert.ok(head.includes(`<html lang="${article.locale.lang}">`));
+    assert.ok(head.includes(`<title>${escapeHtml(article.title)} | ekto</title>`));
+    assert.ok(head.includes(`<link rel="canonical" href="${sitemapOrigin}${article.href}"`));
+    assert.equal([...head.matchAll(/hreflang=/g)].length, article.versions.length + 1);
+    assert.ok(head.includes('"@type":"FAQPage"'));
+    assert.equal([...body.matchAll(/<h1\b/g)].length, 1);
+    assert.doesNotMatch(body, /<div id="root"><\/div>/);
+    const text = decode(body);
+    for (const [question, answer] of article.faqs) assert.ok(text.includes(question) && text.includes(answer));
+    for (const phrase of article.phrases) assert.ok(text.includes(phrase.source) && text.includes(phrase.target));
+    for (const other of article.versions) {
+      assert.ok(head.includes(`hreflang="${other.locale.lang}" href="${sitemapOrigin}${other.href}"`));
+      if (other.href !== article.href) assert.ok(body.includes(`href="${other.href}"`));
+    }
+    for (const match of body.matchAll(/<a\b[^>]*\bhref="(\/[^"#?]*)"/g)) {
+      assert.ok(existsSync(`dist${match[1]}index.html`), `${article.href}: broken link ${match[1]}`);
+    }
+    assert.ok(readFileSync(`dist${article.blogPath}index.html`, "utf8").includes(`href="${article.href}"`));
+    assert.ok(sitemap.includes(`<loc>${sitemapOrigin}${article.href}</loc>`));
+  }
+});
+
+test("the iPhone translation guide is prerendered and discoverable in all five blog languages", { skip: !built && "Run npm run build first" }, () => {
   const slug = "best-live-translation-apps-for-iphone";
   const guidePaths = {
     en: `/blog/${slug}/`,
     ja: `/ja/blog/${slug}/`,
     ko: `/ko/blog/${slug}/`,
     es: "/es/blog/mejores-apps-de-traduccion-en-tiempo-real-para-iphone/",
+    vi: `/vi/blog/${slug}/`,
   };
   const sitemap = readFileSync("dist/sitemap.xml", "utf8");
   assert.ok(readFileSync("dist/robots.txt", "utf8").includes(`Sitemap: ${sitemapOrigin}/sitemap.xml`));
@@ -64,7 +93,7 @@ test("the iPhone translation guide is prerendered and discoverable in all four b
     assert.match(head, /<title>[^<]*2027[^<]*<\/title>/);
     assert.ok(head.includes(`<link rel="canonical" href="${sitemapOrigin}${path}"`));
     assert.ok(head.includes(`<link rel="alternate" hreflang="x-default" href="${sitemapOrigin}${guidePaths.en}"`));
-    assert.equal([...head.matchAll(/hreflang=/g)].length, 5);
+    assert.equal([...head.matchAll(/hreflang=/g)].length, 6);
     assert.equal([...body.matchAll(/<h1\b/g)].length, 1);
     assert.doesNotMatch(body, /<div id="root"><\/div>|\b2026\b/);
     for (const id of ["ekto", "transync", "apple", "google", "soniox", "hono"]) {

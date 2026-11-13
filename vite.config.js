@@ -5,6 +5,7 @@ import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { getLocaleFromPath, isLandingPath } from "./src/i18n/locales.js";
 import { liveTranslationGuides } from "./src/content/live-translation-guide.js";
+import { languagePairArticles } from "./src/content/language-pair-articles.js";
 import { addGuideSeo, GUIDE_SEO_MARKER } from "./src/i18n/live-translation-guide-seo.js";
 import { localizeHtml } from "./src/i18n/seo.js";
 import { validateTranslations } from "./src/i18n/translations.js";
@@ -28,9 +29,12 @@ export default defineConfig({
       transformIndexHtml(html, context) {
         if (!html.includes(GUIDE_SEO_MARKER)) return html;
         const pathname = (context.originalUrl || context.path).split("?")[0].replace(/index\.html$/, "");
-        const guide = liveTranslationGuides.find(({ href }) => href === pathname || href === `${pathname}/`);
-        if (!guide) throw new Error(`Missing live translation guide for ${pathname}`);
-        return addGuideSeo(html, guide);
+        const matches = ({ href }) => href === pathname || href === `${pathname}/`;
+        const guide = liveTranslationGuides.find(matches);
+        if (guide) return addGuideSeo(html, guide);
+        const article = languagePairArticles.find(matches);
+        if (!article) throw new Error(`Missing guide or language-pair article for ${pathname}`);
+        return addGuideSeo(html, article, article.versions);
       },
     },
   ],
@@ -39,6 +43,10 @@ export default defineConfig({
       input: {
         ...Object.fromEntries(liveTranslationGuides.map(({ href, locale }) => [
           `liveTranslationGuide-${locale.code}`,
+          resolve(rootDir, `${href.slice(1)}index.html`),
+        ])),
+        ...Object.fromEntries(languagePairArticles.map(({ href, slug, locale }) => [
+          `${slug}-${locale.code}`,
           resolve(rootDir, `${href.slice(1)}index.html`),
         ])),
         main: resolve(rootDir, "index.html"),
@@ -83,6 +91,11 @@ export default defineConfig({
           rootDir,
           "es/blog/como-entender-clases-y-reuniones-de-trabajo-en-ingles/index.html"
         ),
+        blogIndexVi: resolve(rootDir, "vi/blog/index.html"),
+        lectureCaptionsArticleVi: resolve(rootDir, "vi/blog/top-5-best-live-caption-apps-for-lectures/index.html"),
+        foreignLanguageLecturesArticleVi: resolve(rootDir, "vi/blog/how-to-understand-lectures-in-a-foreign-language/index.html"),
+        businessConferenceTranslationArticleVi: resolve(rootDir, "vi/blog/live-translation-for-business-conferences/index.html"),
+        deafHardOfHearingCaptionsArticleVi: resolve(rootDir, "vi/blog/live-captions-for-deaf-hard-of-hearing-events/index.html"),
         blogIndexJa: resolve(rootDir, "ja/blog/index.html"),
         lectureCaptionsArticleJa: resolve(
           rootDir,

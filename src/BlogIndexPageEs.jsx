@@ -22,6 +22,7 @@ function BlogIndexPageEs() {
             <a href="/ja/blog/" lang="ja" className="font-semibold text-blue-700 underline underline-offset-4">日本語</a>
             <a href="/ko/blog/" lang="ko" className="font-semibold text-blue-700 underline underline-offset-4">한국어</a>
             <span aria-current="page" className="font-semibold text-slate-900">Español</span>
+            <a href="/vi/blog/" lang="vi" className="font-semibold text-blue-700 underline underline-offset-4">Tiếng Việt</a>
           </nav>
           <p className="mb-4 text-sm font-semibold text-blue-700">Blog de ekto</p>
           <h1 className="mb-6 text-4xl font-bold leading-tight tracking-tight text-slate-900 md:text-5xl">Guías de traducción y subtítulos en vivo</h1>

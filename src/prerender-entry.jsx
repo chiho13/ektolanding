@@ -18,6 +18,9 @@ import ForeignLanguageLecturesPageKo from "./ForeignLanguageLecturesPageKo.jsx";
 import BlogIndexPageEs from "./BlogIndexPageEs.jsx";
 import SpanishLecturesWorkPage from "./SpanishLecturesWorkPage.jsx";
 import SpanishConversationsPage from "./SpanishConversationsPage.jsx";
+import { viBlogPages } from "./blog-pages-vi.js";
+import LanguagePairArticlePage from "./LanguagePairArticlePage.jsx";
+import { languagePairArticles } from "./content/language-pair-articles.js";
 import LiveTranslationGuidePage from "./LiveTranslationGuidePage.jsx";
 import { liveTranslationGuides } from "./content/live-translation-guide.js";
 
@@ -44,6 +47,7 @@ const pages = [
   ["ja/blog/how-to-understand-lectures-in-a-foreign-language/index.html", ForeignLanguageLecturesPageJa],
   ["ja/blog/live-translation-for-business-conferences/index.html", BusinessConferenceTranslationPageJa],
   ["ja/blog/live-captions-for-deaf-hard-of-hearing-events/index.html", DeafHardOfHearingCaptionsPageJa],
+  ...Object.entries(viBlogPages).map(([slug, Component]) => [`vi/blog/${slug && `${slug}/`}index.html`, Component]),
 ];
 
 export function renderAll() {
@@ -53,6 +57,9 @@ export function renderAll() {
   }
   for (const guide of liveTranslationGuides) {
     out[`${guide.href.slice(1)}index.html`] = renderToString(<LiveTranslationGuidePage guide={guide} />);
+  }
+  for (const article of languagePairArticles) {
+    out[`${article.href.slice(1)}index.html`] = renderToString(<LanguagePairArticlePage article={article} />);
   }
   return out;
 }

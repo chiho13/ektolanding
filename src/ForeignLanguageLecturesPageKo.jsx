@@ -98,6 +98,7 @@ function ForeignLanguageLecturesPageKo() {
             <a href="/blog/how-to-understand-lectures-in-a-foreign-language/" lang="en" className="font-semibold text-blue-700 underline underline-offset-4">English</a>
             <a href="/ja/blog/how-to-understand-lectures-in-a-foreign-language/" lang="ja" className="font-semibold text-blue-700 underline underline-offset-4">日本語</a>
             <span aria-current="page" className="font-semibold text-slate-900">한국어</span>
+            <a href="/vi/blog/how-to-understand-lectures-in-a-foreign-language/" lang="vi" className="font-semibold text-blue-700 underline underline-offset-4">Tiếng Việt</a>
           </nav>
           <p className="text-sm text-slate-500 mb-6">2026년 10월 8일 한국어판</p>
           <figure className="mb-10 overflow-hidden rounded-2xl bg-white border border-slate-200">

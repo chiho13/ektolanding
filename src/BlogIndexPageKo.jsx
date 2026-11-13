@@ -1,8 +1,10 @@
 import appIcon from "./assets/ekto.png";
 import { liveTranslationGuide } from "./content/live-translation-guide.js";
+import { languagePairArticlesFor } from "./content/language-pair-articles.js";
 
 function BlogIndexPageKo() {
   const guide = liveTranslationGuide.ko;
+  const pair = languagePairArticlesFor("ko")[0];
   return (
     <div className="min-h-screen bg-slate-50" lang="ko">
       <header className="sticky top-0 z-50 border-b border-slate-200 bg-white px-6 py-4">
@@ -22,6 +24,7 @@ function BlogIndexPageKo() {
             <a href="/ja/blog/" lang="ja" className="font-semibold text-blue-700 underline underline-offset-4">日本語</a>
             <span aria-current="page" className="font-semibold text-slate-900">한국어</span>
             <a href="/es/blog/" lang="es" className="font-semibold text-blue-700 underline underline-offset-4">Español</a>
+            <a href="/vi/blog/" lang="vi" className="font-semibold text-blue-700 underline underline-offset-4">Tiếng Việt</a>
           </nav>
           <p className="mb-4 text-sm font-semibold text-blue-700">ekto 블로그</p>
           <h1 className="mb-6 text-4xl font-bold leading-tight tracking-tight text-slate-900 md:text-5xl">실시간 번역과 영어 회화 연습 가이드</h1>
@@ -34,6 +37,14 @@ function BlogIndexPageKo() {
             </h2>
             <p className="mb-4 text-lg leading-8 text-slate-700">{guide.description}</p>
             <a href={guide.href} className="inline-flex font-semibold text-blue-700 hover:text-blue-800">가이드 읽기 →</a>
+          </article>
+          <article className="mb-6 rounded-2xl border border-slate-200 bg-white p-6 transition-shadow hover:shadow-lg">
+            <p className="mb-3 text-sm font-semibold text-blue-700">{pair.category}</p>
+            <h2 className="mb-3 text-2xl font-bold text-slate-900">
+              <a href={pair.href} className="hover:text-blue-700">{pair.title}</a>
+            </h2>
+            <p className="mb-4 text-lg leading-8 text-slate-700">{pair.description}</p>
+            <a href={pair.href} className="inline-flex font-semibold text-blue-700 hover:text-blue-800">가이드 읽기 →</a>
           </article>
           <article className="rounded-2xl border border-slate-200 bg-white p-6 transition-shadow hover:shadow-lg">
             <p className="mb-3 text-sm font-semibold text-blue-700">영어 회화 연습</p>

@@ -15,6 +15,7 @@ export const locales = [
   { code: "ja", name: "日本語", path: "/ja/", lang: "ja", ogLocale: "ja_JP" },
   { code: "zh-hans", name: "简体中文", path: "/zh-hans/", lang: "zh-Hans", ogLocale: "zh_CN" },
   { code: "nl", name: "Nederlands", path: "/nl/", lang: "nl", ogLocale: "nl_NL" },
+  { code: "vi", name: "Tiếng Việt", path: "/vi/", lang: "vi", ogLocale: "vi_VN" },
 ];
 
 export const supportedLanguages = locales.map(({ code }) => code);
@@ -38,6 +39,7 @@ export const articleSlugs = [
 const translatedArticles = {
   ja: articleSlugs.slice(0, 4),
   ko: [articleSlugs[2], articleSlugs[4]],
+  vi: articleSlugs.slice(0, 4),
 };
 export function getArticlePath(code, slug) {
   const prefix = translatedArticles[code]?.includes(slug) ? `/${code}` : "";
@@ -55,5 +57,5 @@ export function getLocalUseCaseArticle(code, index) {
   return localUseCaseArticles[code]?.[index];
 }
 export function getBlogPath(code) {
-  return ["ja", "ko", "es"].includes(code) ? `/${code}/blog/` : "/blog/";
+  return ["ja", "ko", "es", "vi"].includes(code) ? `/${code}/blog/` : "/blog/";
 }

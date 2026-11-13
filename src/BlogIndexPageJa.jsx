@@ -1,8 +1,10 @@
 import appIcon from "./assets/ekto.png";
 import { liveTranslationGuide } from "./content/live-translation-guide.js";
+import { languagePairArticlesFor } from "./content/language-pair-articles.js";
 
 const articles = [
   liveTranslationGuide.ja,
+  ...languagePairArticlesFor("ja"),
   {
     title: "聴覚障害・難聴の人のための対面イベント向けライブ字幕",
     description:
@@ -64,6 +66,7 @@ function BlogIndexPageJa() {
             <span aria-current="page" className="font-semibold text-slate-900">日本語</span>
             <a href="/ko/blog/" lang="ko" className="font-semibold text-blue-700 underline underline-offset-4">한국어</a>
             <a href="/es/blog/" lang="es" className="font-semibold text-blue-700 underline underline-offset-4">Español</a>
+            <a href="/vi/blog/" lang="vi" className="font-semibold text-blue-700 underline underline-offset-4">Tiếng Việt</a>
           </nav>
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-blue-700 mb-4">
             Blog

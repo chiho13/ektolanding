@@ -32,6 +32,13 @@ const entries = {
     relatedPath: "/es/blog/como-entender-clases-y-reuniones-de-trabajo-en-ingles/",
     store: "es",
   },
+  vi: {
+    title: "Ứng dụng dịch trực tiếp tốt nhất cho iPhone năm 2027",
+    description: "So sánh sáu ứng dụng dịch trực tiếp cho iPhone năm 2027: từ phụ đề dịch liên tục cho bài giảng và cuộc họp đến dịch bằng giọng nói và phụ đề cho livestream.",
+    category: "Hướng dẫn chọn ứng dụng",
+    relatedPath: "/vi/blog/how-to-understand-lectures-in-a-foreign-language/",
+    store: "vn",
+  },
 };
 
 export const liveTranslationGuides = Object.entries(entries).map(([code, entry]) => {

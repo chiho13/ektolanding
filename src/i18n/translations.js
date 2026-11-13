@@ -11,9 +11,10 @@ import ko from "./locales/ko.js";
 import ja from "./locales/ja.js";
 import zhHans from "./locales/zh-hans.js";
 import nl from "./locales/nl.js";
+import vi from "./locales/vi.js";
 import { getLocale, supportedLanguages } from "./locales.js";
 
-export const translations = { en, fr, es, it, de, "pt-br": ptBr, nb, sv, fi, ko, ja, "zh-hans": zhHans, nl };
+export const translations = { en, fr, es, it, de, "pt-br": ptBr, nb, sv, fi, ko, ja, "zh-hans": zhHans, nl, vi };
 export const getTranslation = (code) => translations[getLocale(code).code];
 
 // Validate every leaf and array length: missing copy must never silently ship in English.

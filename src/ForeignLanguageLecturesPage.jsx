@@ -97,6 +97,7 @@ function ForeignLanguageLecturesPage() {
             <span aria-current="page" className="font-semibold text-slate-900">English</span>
             <a href="/ja/blog/how-to-understand-lectures-in-a-foreign-language/" lang="ja" className="font-semibold text-blue-700 underline underline-offset-4">日本語</a>
             <a href="/ko/blog/how-to-understand-lectures-in-a-foreign-language/" lang="ko" className="font-semibold text-blue-700 underline underline-offset-4">한국어</a>
+            <a href="/vi/blog/how-to-understand-lectures-in-a-foreign-language/" lang="vi" className="font-semibold text-blue-700 underline underline-offset-4">Tiếng Việt</a>
           </nav>
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-blue-700 mb-2">
             Blog

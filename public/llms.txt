@@ -41,10 +41,17 @@ An attendee can start continuous translated captions on their own iPhone during 
 - Best live translation apps for iPhone in 2027: https://www.voicetranslate.app/blog/best-live-translation-apps-for-iphone/
 - Korean blog: https://voicetranslate.app/ko/blog/
 - Spanish blog: https://voicetranslate.app/es/blog/
+- Vietnamese blog: https://voicetranslate.app/vi/blog/
 - Real-time conversation translation into Spanish (Spanish guide): https://voicetranslate.app/es/blog/traductor-de-conversaciones-en-tiempo-real/
 - Understanding lectures and work meetings in English (Spanish guide): https://voicetranslate.app/es/blog/como-entender-clases-y-reuniones-de-trabajo-en-ingles/
 - Korean-to-English translation for English practice (English guide): https://voicetranslate.app/blog/practice-english-with-korean-to-english-live-translation/
 - Korean-to-English translation for English practice (Korean guide): https://voicetranslate.app/ko/blog/practice-english-with-korean-to-english-live-translation/
+- Korean-to-Vietnamese live translation (English guide): https://www.voicetranslate.app/blog/korean-to-vietnamese-live-translation/
+- Korean-to-Vietnamese live translation (Korean guide): https://www.voicetranslate.app/ko/blog/korean-to-vietnamese-live-translation/
+- Korean-to-Vietnamese live translation (Vietnamese guide): https://www.voicetranslate.app/vi/blog/korean-to-vietnamese-live-translation/
+- Japanese-to-Vietnamese live translation (English guide): https://www.voicetranslate.app/blog/japanese-to-vietnamese-live-translation/
+- Japanese-to-Vietnamese live translation (Japanese guide): https://www.voicetranslate.app/ja/blog/japanese-to-vietnamese-live-translation/
+- Japanese-to-Vietnamese live translation (Vietnamese guide): https://www.voicetranslate.app/vi/blog/japanese-to-vietnamese-live-translation/
 - Live captions for Deaf and hard-of-hearing people: https://voicetranslate.app/blog/live-captions-for-deaf-hard-of-hearing-events/
 - Live translation for business conferences: https://voicetranslate.app/blog/live-translation-for-business-conferences/
 - Understanding lectures in a foreign language (Korean guide): https://voicetranslate.app/ko/blog/how-to-understand-lectures-in-a-foreign-language/
