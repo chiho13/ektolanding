@@ -1,6 +1,6 @@
 export default {
-  seoTitle: "Live Translation for In-Person Meetings & Lectures | ekto",
-  seoDescription: "Follow in-person meetings, lectures and conversations with continuous live translation and captions on iPhone. Read along in 37+ languages, even from the back row.",
+  seoTitle: "Live Voice Translator & AI Interpreter for iPhone | ekto",
+  seoDescription: "Use ekto as a live voice translator and AI interpreter on iPhone. Follow meetings, lectures and conversations with continuous translated captions in 37+ languages.",
   imageAlt: "ekto showing live captions and translation on iPhone",
   organizers: "For event organizers",
   blog: "Blog",
@@ -17,7 +17,7 @@ export default {
   onAppStore: "on the App Store",
   heroEyebrow: "Understand anyone, anywhere",
   heroTitle: "Live translation for in-person meetings and lectures.",
-  heroDescription: "Tap once and follow continuous translated captions as people speak. Understand long meetings, lectures and everyday conversations in 37+ languages, even from the back of the room.",
+  heroDescription: "Use ekto as your AI interpreter for conversations in the room. Tap once and follow continuous translated captions through meetings and lectures in 37+ languages, even from the back of the room.",
   scan: "Scan to download on iPhone",
   proof: ["Free to download", "37+ languages", "No setup required"],
   howTitle: "How ekto works",

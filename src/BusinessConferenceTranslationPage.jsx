@@ -1,5 +1,6 @@
 import appStoreButton from "./assets/downloadbtn.svg";
 import appIcon from "./assets/ekto.png";
+import { liveTranslationGuide } from "./content/live-translation-guide.js";
 
 const useCases = [
   "International business conferences",
@@ -75,7 +76,7 @@ function BusinessConferenceTranslationPage() {
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-blue-700 mb-2">
             Blog
           </p>
-          <p className="text-sm text-slate-500 mb-6">Updated July 2026</p>
+          <p className="text-sm text-slate-500 mb-6">Updated November 15, 2026</p>
 
           <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-slate-900 mb-6">
             Live Translation for Business Conferences: Understand Every Speaker
@@ -144,6 +145,12 @@ function BusinessConferenceTranslationPage() {
                 <li key={benefit}>{benefit}</li>
               ))}
             </ul>
+            <p className="mt-5 text-lg leading-8 text-slate-700">
+              Attending with your own phone? Compare{" "}
+              <a href={liveTranslationGuide.en.href} className="font-semibold text-blue-700 underline underline-offset-4">live translation apps for iPhone</a> to
+              choose a tool for following talks, reading captions, and reviewing
+              the text afterward.
+            </p>
           </section>
 
           <section className="mb-12">
@@ -155,6 +162,12 @@ function BusinessConferenceTranslationPage() {
               event organizers create a better experience for international
               guests. A multilingual event is easier to attend, easier to
               recommend, and easier to trust.
+            </p>
+            <p className="mb-5 text-lg leading-8 text-slate-700">
+              To offer shared captions, follow our{" "}
+              <a href="/for-event-organizers/" className="font-semibold text-blue-700 underline underline-offset-4">Live Link setup for event organizers</a>.
+              Start the session in ekto and share a link or QR code so attendees
+              can read in their browser. Each self-serve Live Link lasts up to one hour.
             </p>
             <ul className="list-disc pl-6 space-y-3 text-lg leading-8 text-slate-700">
               {organizerBenefits.map((benefit) => (

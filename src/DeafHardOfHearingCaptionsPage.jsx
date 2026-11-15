@@ -38,20 +38,31 @@ function DeafHardOfHearingCaptionsPage() {
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-blue-700 mb-2">
             Blog
           </p>
-          <p className="text-sm text-slate-500 mb-6">Updated July 2026</p>
+          <p className="text-sm text-slate-500 mb-6">Updated November 15, 2026</p>
           <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-slate-900 mb-6">
-            Live Captions for Deaf and Hard-of-Hearing People at In-Person Events
+            Live Captions on iPhone for Deaf and Hard-of-Hearing People
           </h1>
           <p className="text-lg leading-8 text-slate-700 mb-8">
-            Live captions are not only for video calls. They can also help Deaf
-            and hard-of-hearing people follow what is being said in real-world
-            places: at dinner, in lectures, during doctor appointments, at the
-            airport, at a hotel desk, or inside a busy event room.
+            ekto turns speech around you into live captions on your iPhone.
+            Open the app, allow microphone access, choose the spoken language,
+            and start reading while the conversation continues. Captions can
+            help at dinner, in lectures, at appointments, while travelling,
+            and at in-person events.
           </p>
           <p className="text-lg leading-8 text-slate-700 mb-10">
-            The goal is simple: helping you stay independent and confident in
-            your everyday life.
+            Read speech in its original language or choose translated captions
+            when someone speaks another language. Type Reply lets you show a
+            large-text response when you want the other person to read your answer.
           </p>
+
+          <section className="mb-12 rounded-2xl border border-blue-200 bg-blue-50 p-6">
+            <h2 className="text-2xl md:text-3xl font-bold text-slate-900 mb-5">How to Start Live Captions in ekto</h2>
+            <ol className="list-decimal pl-6 space-y-4 text-lg leading-8 text-slate-700">
+              <li><strong>Open ekto on your iPhone.</strong> Connect to the internet and allow microphone access so the app can hear the conversation.</li>
+              <li><strong>Choose captions or translation.</strong> Use captions for the original spoken words. In translation mode, choose the spoken language and the language you want to read.</li>
+              <li><strong>Place the phone where it can hear clearly.</strong> Start the session and read the captions as people speak. Move closer when possible and check details if noise or overlapping speech makes the text unclear.</li>
+            </ol>
+          </section>
 
           <figure className="mb-12 overflow-hidden rounded-2xl bg-white border border-slate-200">
             <img
@@ -73,6 +84,17 @@ function DeafHardOfHearingCaptionsPage() {
             <p className="text-lg leading-8 text-slate-700">
               This is useful when speech is fast, the room is noisy, the speaker
               is far away, or you need a second way to follow the conversation.
+            </p>
+          </section>
+
+          <section className="mb-12">
+            <h2 className="text-2xl md:text-3xl font-bold text-slate-900 mb-5">Same-Language Captions or Translated Captions?</h2>
+            <p className="text-lg leading-8 text-slate-700">
+              Same-language captions show speech as text in the language being
+              spoken: someone speaks English, and you read English. Translated
+              captions show the meaning in your chosen reading language. Choose
+              the mode that helps you follow the conversation; you do not need
+              a translation when you simply want to read the original words.
             </p>
           </section>
 
@@ -103,6 +125,11 @@ function DeafHardOfHearingCaptionsPage() {
                 <li key={situation}>{situation}</li>
               ))}
             </ul>
+            <p className="mt-5 text-lg leading-8 text-slate-700">
+              Organizing a talk, workshop, or community event? See how to{" "}
+              <a href="/for-event-organizers/" className="font-semibold text-blue-700 underline underline-offset-4">share live captions with your audience using Live Link</a>,
+              so attendees can read on their own devices through a link or QR code.
+            </p>
           </section>
 
           <section className="mb-12">

@@ -1,7 +1,7 @@
-import { APP_STORE_URL, getBlogPath, getLocale } from "../i18n/locales.js";
+import { APP_STORE_URL, SITE_URL, getBlogPath, getLocale } from "../i18n/locales.js";
 
 // The apex host redirects to www in production. Use the destination in all guide metadata.
-export const guideOrigin = "https://www.voicetranslate.app";
+export const guideOrigin = SITE_URL;
 
 const entries = {
   en: {

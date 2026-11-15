@@ -1,5 +1,6 @@
 import appStoreButton from "./assets/downloadbtn.svg";
 import appIcon from "./assets/ekto.png";
+import { liveTranslationGuide } from "./content/live-translation-guide.js";
 
 const lectureCaptionApps = [
   {
@@ -24,9 +25,9 @@ const lectureCaptionApps = [
   },
   {
     name: "Google Translate",
-    summary: "授業前後に短い表現や単語を確認する用途では手軽です。",
+    summary: "文字起こし機能で講義やスピーチをほぼリアルタイムに翻訳し、文字起こしを保存・コピー・共有できます。",
     highlight:
-      "短いフレーズや語彙の確認には役立ちますが、長い講義を聞き続ける用途には特化していません。",
+      "対応言語やアプリのバージョンを確認し、授業中の読みやすさ、ノートとの併用、授業後の復習方法を比較しましょう。",
   },
   {
     name: "AVA",
@@ -65,7 +66,7 @@ function BlogArticlePageJa() {
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-blue-700 mb-2">
             Blog
           </p>
-          <p className="text-sm text-slate-500 mb-6">2026年7月更新</p>
+          <p className="text-sm text-slate-500 mb-6">2026年11月15日更新</p>
           <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-slate-900 mb-6">
             講義におすすめのライブ字幕アプリ5選
           </h1>
@@ -134,6 +135,16 @@ function BlogArticlePageJa() {
               <li>大教室や雑音のある環境でも使いやすい安定性</li>
               <li>キャンパスで日常的に使えるシンプルなモバイル体験</li>
             </ul>
+            <p className="mt-5 text-lg leading-8 text-slate-700">
+              翻訳も必要な方は、対応言語や機能をまとめた{" "}
+              <a href={liveTranslationGuide.ja.href} className="font-semibold text-blue-700 underline underline-offset-4">iPhoneのリアルタイム翻訳アプリ比較ガイド</a>をご覧ください。
+              日常の会話で字幕を使い、文字で返事を伝える方法は、{" "}
+              <a href="/ja/blog/live-captions-for-deaf-hard-of-hearing-events/" className="font-semibold text-blue-700 underline underline-offset-4">聴覚障害・難聴の人のためのライブ字幕ガイド</a>で紹介しています。
+            </p>
+            <p className="mt-5 text-base leading-7 text-slate-600">
+              Google翻訳の講義翻訳と文字起こし保存については、{" "}
+              <a href="https://support.google.com/translate/answer/9724492?co=GENIE.Platform%3DiOS&hl=ja" className="font-semibold text-blue-700 underline underline-offset-4">Google翻訳の公式ヘルプ</a>をご確認ください。
+            </p>
           </section>
 
           <section className="mb-16">

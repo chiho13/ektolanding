@@ -6,12 +6,21 @@ import appStoreQr from "./assets/appstore-qr.svg";
 
 import { getTranslation, getLocale, getArticlePath, getBlogPath } from "./i18n/index.js";
 import { APP_STORE_URL, articleSlugs, getLocalUseCaseArticle } from "./i18n/locales.js";
+import { liveTranslationGuide } from "./content/live-translation-guide.js";
 import LanguageSelector from "./i18n/LanguageSelector.jsx";
 
 function App({ locale = "en" }) {
   const currentLocale = getLocale(locale);
   const t = getTranslation(currentLocale.code);
   const articlePath = (slug) => getArticlePath(currentLocale.code, slug);
+  const featuredGuide = liveTranslationGuide[currentLocale.code];
+  const footerArticles = [
+    ...(featuredGuide ? [featuredGuide] : []),
+    ...t.articles.slice(0, 3).map(([, title], index) => ({
+      title,
+      href: articlePath(articleSlugs[index]),
+    })),
+  ];
   const useCases = t.useCases.map(([title, description], index) => ({
     title, description,
     href: getLocalUseCaseArticle(currentLocale.code, index) ?? (index < 3 ? articlePath([articleSlugs[2], articleSlugs[1], articleSlugs[0]][index]) : undefined),
@@ -441,7 +450,9 @@ function App({ locale = "en" }) {
             {t.articles.map(([category, title, description], index) => (
               <article key={articleSlugs[index]} className={`rounded-2xl border p-6 ${index === 4 ? "border-blue-200 bg-blue-50 md:col-span-2 lg:col-span-4" : "border-slate-200 bg-slate-50"}`}>
                 <p className="text-sm font-semibold uppercase tracking-[0.16em] text-blue-700 mb-3">{category}</p>
-                <h3 className="text-xl font-bold text-slate-900 mb-3">{title}</h3>
+                <h3 className="text-xl font-bold text-slate-900 mb-3">
+                  <a href={articlePath(articleSlugs[index])} className="hover:text-blue-700 hover:underline underline-offset-4">{title}</a>
+                </h3>
                 <p className="text-base leading-7 text-slate-700 mb-5">{description}</p>
                 <a href={articlePath(articleSlugs[index])} className="inline-flex font-semibold text-blue-700 hover:text-blue-800">{t.readArticle}<span aria-hidden="true"> →</span></a>
               </article>
@@ -509,8 +520,21 @@ function App({ locale = "en" }) {
 
       {/* Footer */}
       <footer className="px-6 py-8 bg-gray-800">
-        <div className="max-w-6xl mx-auto text-center text-gray-400 pb-16 sm:pb-0">
-          <p>
+        <div className="max-w-6xl mx-auto pb-16 sm:pb-0">
+          <nav aria-label={t.blog} className="border-b border-gray-700 pb-6">
+            <div className="mb-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+              <h2 className="text-base font-semibold text-white">{t.blogTitle}</h2>
+              <a href={getBlogPath(currentLocale.code)} className="shrink-0 text-sm font-semibold text-blue-300 hover:text-white hover:underline underline-offset-4">{t.allArticles}<span aria-hidden="true"> →</span></a>
+            </div>
+            <ul className="grid gap-x-8 gap-y-3 sm:grid-cols-2">
+              {footerArticles.map(({ title, href }) => (
+                <li key={href}>
+                  <a href={href} className="text-sm leading-6 text-gray-300 hover:text-white hover:underline underline-offset-4">{title}</a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+          <p className="mt-6 text-center text-sm text-gray-400">
             &copy; {new Date().getFullYear()} ekto: Live AI Captions. {t.rights}
           </p>
         </div>

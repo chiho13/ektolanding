@@ -1,5 +1,6 @@
 import appStoreButton from "./assets/downloadbtn.svg";
 import appIcon from "./assets/ekto.png";
+import { liveTranslationGuide } from "./content/live-translation-guide.js";
 
 const tips = [
   {
@@ -25,7 +26,7 @@ const tips = [
   {
     title: "短文用ではなく講義全体に向いたツールを選ぶ",
     body:
-      "Google翻訳は単語や短い文の確認には便利ですが、講義は長く、連続的で、文脈が重要です。Ektoは最大2時間の長いセッション向けに作られているため、授業全体を通して安定した字幕と翻訳が必要な場面に向いています。",
+      "Google翻訳にも、講義をほぼリアルタイムに翻訳し、文字起こしを保存する機能があります。対応言語、授業中の読みやすさ、ノートとの併用、授業後の復習方法を比較しましょう。ektoのサブスクリプションでは、個人のライブセッションを1回につき最大2時間利用できます。",
   },
   {
     title: "聞きやすい席を選びつつ、完璧でない教室にも備える",
@@ -53,7 +54,7 @@ const faqs = [
   {
     question: "Google翻訳は講義の理解に役立ちますか？",
     answer:
-      "Google翻訳は単語や短いフレーズの確認には役立ちますが、講義全体のメインツールとしては理想的ではありません。留学生には、継続的な聞き取り、リアルタイム字幕、ライブ翻訳、授業後に確認できる保存済み文字起こしが必要になることが多いです。",
+      "はい。Google翻訳の文字起こし機能では、講義やスピーチをほぼリアルタイムに翻訳し、文字起こしを保存できます。対応言語とアプリのバージョンを確認し、字幕の読みやすさ、ノートとの併用、保存したテキストの復習方法が授業に合うか比較しましょう。",
   },
   {
     question: "外国語の講義についていく一番よい方法は何ですか？",
@@ -102,7 +103,7 @@ function ForeignLanguageLecturesPageJa() {
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-blue-700 mb-2">
             Blog
           </p>
-          <p className="text-sm text-slate-500 mb-6">2026年7月更新</p>
+          <p className="text-sm text-slate-500 mb-6">2026年11月15日更新</p>
           <figure className="mb-10 overflow-hidden rounded-2xl bg-white border border-slate-200">
             <img
               src="/blog/foreign-language-lecture-illustration.png"
@@ -169,6 +170,12 @@ function ForeignLanguageLecturesPageJa() {
                 講義におすすめのライブ字幕アプリ
               </a>
               の記事もご覧ください。
+            </p>
+            <p className="mt-5 text-lg leading-8 text-slate-700">
+              翻訳機能や対応言語を広く比較したい方は、{" "}
+              <a href={liveTranslationGuide.ja.href} className="font-semibold text-blue-700 underline underline-offset-4">iPhoneのリアルタイム翻訳アプリ比較ガイド</a>も参考にしてください。
+              Google翻訳の文字起こし機能については、{" "}
+              <a href="https://support.google.com/translate/answer/9724492?co=GENIE.Platform%3DiOS&hl=ja" className="font-semibold text-blue-700 underline underline-offset-4">Googleの公式ヘルプ</a>で確認できます。
             </p>
           </section>
 

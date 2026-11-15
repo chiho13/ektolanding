@@ -33,7 +33,7 @@ const faqs = [
   {
     question: "Do attendees need to download the Ekto app?",
     answer:
-      "No. The organizer starts Live Link in the Ekto app, then attendees open the shared link in a web browser on their own device.",
+      "No. The organizer starts Live Link in the Ekto app and shares a link or QR code. Attendees open it in a web browser on their own device to read the live captions or translation.",
   },
   {
     question: "How long does a self-serve Live Link last?",
@@ -298,8 +298,10 @@ function EventOrganizersPage() {
                 </span>
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-blue-100 md:text-xl">
-                Run a one-hour session yourself with Ekto Live Link—or tell us
-                about a tailored solution for a longer or more complex event.
+                Let attendees read live captions and translation on their own
+                phones. Start Ekto Live Link and share a link or QR code for a
+                session of up to one hour. For a longer or more complex event,
+                tell us about your requirements.
               </p>
               <div className="mt-9 flex flex-col gap-3 sm:flex-row">
                 <a
@@ -361,7 +363,7 @@ function EventOrganizersPage() {
                 <ul className="mt-7 space-y-4 text-slate-700">
                   {[
                     "Up to one hour per Live Link",
-                    "Share with attendees by link",
+                    "Share with attendees by link or QR code",
                     "Guests follow on their own devices",
                     "Built for short, in-person sessions",
                   ].map((item) => (
@@ -428,11 +430,13 @@ function EventOrganizersPage() {
                   How Live Link works
                 </p>
                 <h2 className="mt-3 text-3xl font-bold tracking-tight md:text-4xl">
-                  From spoken words to every screen
+                  Set up your conference translator in three steps
                 </h2>
                 <p className="mt-5 text-lg leading-8 text-slate-600">
-                  The organizer runs Ekto near the speaker. Attendees follow the
-                  live captions or translation from a shared web link.
+                  The organizer runs Ekto where it can hear the speaker clearly.
+                  Attendees open a link or scan a QR code to read live captions
+                  or translation in their browser. If multiple caption languages
+                  are available in the session, they can choose one to follow.
                 </p>
               </div>
 
@@ -442,13 +446,13 @@ function EventOrganizersPage() {
                     icon: Smartphone,
                     title: "Start in Ekto",
                     description:
-                      "Choose live captions or translation and create a Live Link in the app.",
+                      "Choose captions or translation, set the languages for your session, and create a Live Link in the app.",
                   },
                   {
                     icon: Link2,
-                    title: "Share the link",
+                    title: "Share a link or QR code",
                     description:
-                      "Send it directly or display it for attendees to open on their devices.",
+                      "Send the viewer link before the talk or display its QR code for attendees to scan on their own devices.",
                   },
                   {
                     icon: Users,

@@ -1,5 +1,6 @@
 import appStoreButton from "./assets/downloadbtn.svg";
 import appIcon from "./assets/ekto.png";
+import { liveTranslationGuide } from "./content/live-translation-guide.js";
 
 const lectureCaptionApps = [
   {
@@ -26,9 +27,9 @@ const lectureCaptionApps = [
   {
     name: "Google Translate",
     summary:
-      "Convenient for quick translation checks before or after class.",
+      "Translates lectures and speeches in near real time through Transcribe, with options to save, copy, and share transcripts.",
     highlight:
-      "Helpful for short phrases and vocabulary, but less specialized for long lecture-style listening.",
+      "Check supported languages and the current app version, then compare how captions fit your note-taking and review workflow.",
   },
   {
     name: "AVA",
@@ -68,7 +69,7 @@ function BlogArticlePage() {
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-blue-700 mb-2">
             Blog
           </p>
-          <p className="text-sm text-slate-500 mb-6">Updated July 2026</p>
+          <p className="text-sm text-slate-500 mb-6">Updated November 15, 2026</p>
           <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-slate-900 mb-6">
             Top 5 Best Live Caption Apps for Lectures in 2026
           </h1>
@@ -159,6 +160,18 @@ function BlogArticlePage() {
               <li>Reliable performance in large rooms and noisy environments.</li>
               <li>Simple mobile access for everyday campus use.</li>
             </ul>
+            <p className="mt-5 text-lg leading-8 text-slate-700">
+              If you also need translation, compare the languages and features
+              in our guide to{" "}
+              <a href={liveTranslationGuide.en.href} className="font-semibold text-blue-700 underline underline-offset-4">live translation apps for iPhone</a>.
+              For everyday accessibility and ways to answer visually, read about{" "}
+              <a href="/blog/live-captions-for-deaf-hard-of-hearing-events/" className="font-semibold text-blue-700 underline underline-offset-4">live captions for deaf and hard-of-hearing people</a>.
+            </p>
+            <p className="mt-5 text-base leading-7 text-slate-600">
+              Google describes its lecture translation and transcript-saving
+              features in the{" "}
+              <a href="https://support.google.com/translate/answer/9724492?co=GENIE.Platform%3DiOS&hl=en" className="font-semibold text-blue-700 underline underline-offset-4">Google Translate Transcribe documentation</a>.
+            </p>
           </section>
 
           <section className="mb-16">

@@ -1,10 +1,19 @@
-# How to Understand Lectures in a Foreign Language: 9 Tips for International Students
+# Live Lecture Translation on iPhone: 9 Tips for International Students
+
+Updated November 15, 2026
+
+To follow a lecture in a foreign language, open ekto on your iPhone, choose the spoken language and the language you want to read, and tap once to start continuous translated captions. You can read along while the lecturer speaks and save the text to review after class.
+
+This guide covers setup, microphone placement, taking notes while captions stay visible, and using a lecture transcript to study later. An internet connection and microphone access are required.
 
 ![Illustration of a teacher explaining a lecture chart in front of a classroom board](/blog/foreign-language-lecture-illustration.png)
 
-You are sitting in a lecture hall abroad. The professor is speaking quickly, the slides are full of unfamiliar terms, and by the time you translate one sentence in your head, the class has already moved to the next idea. That is the real problem behind foreign language lectures: you are not just listening, you are listening, translating, taking notes, and trying not to fall behind at the same time.
+## How to Translate a Live Lecture on iPhone
 
-If you are wondering how to understand lectures in a foreign language, these study abroad lecture tips will help you follow class in real time and review it later with less stress.
+1. **Choose your languages.** Set the lecture language as the source and your reading language as the translation target. Use same-language captions when you want the original words.
+2. **Check the sound before class.** Allow microphone access, check your internet connection, and place the iPhone where it can hear the lecturer. Sit closer when possible; distance, background noise, and overlapping speakers affect accuracy.
+3. **Start once and keep reading.** Captions update while the lecturer continues. Picture-in-Picture keeps the text visible in a floating window when you switch to a note-taking app.
+4. **Save the text for review.** Revisit the transcript in history, check unfamiliar terms, and fill gaps in your notes. ekto saves text rather than an audio recording.
 
 ## Why Foreign Language Lectures Are So Hard
 
@@ -28,8 +37,8 @@ The best international student lecture app should help you follow the room while
 4. **Translate the lecture as it happens**  
    Live translation for lectures is different from translating a phrase after class. The value is immediate: you can follow the professor's explanation while it is still happening, which is especially useful in technical classes, guest lectures, and seminars.
 
-5. **Use a tool made for full lectures, not short phrases**  
-   Google Translate is useful for quick words or short sentences, but lectures are long, continuous, and full of context. Ekto is built for long sessions up to 2 hours, making it a better fit when you need steady captions and translation through an entire class.
+5. **Compare lecture transcription and translation features**
+   Google Translate can translate lectures in near real time and save transcripts. When choosing a lecture transcription app, check the languages you need, how easily you can read during class, and how you will take notes and review the text. With an ekto subscription, each personal live session supports up to 2 hours.
 
 6. **Choose the clearest seat, but plan for imperfect rooms**  
    Sit closer when you can, but you will not always control the room. Large lecture halls, quiet professors, side conversations, and distance from the speaker all make listening harder. Ekto is designed for in-person rooms and can translate speech even when you are seated toward the back of the classroom.
@@ -47,15 +56,17 @@ The best international student lecture app should help you follow the room while
 
 Ekto is built for in-person live captions and translation, so it fits the way lectures actually happen. You can open the app, follow the professor as live text or translated captions, and keep listening through a long class instead of restarting a short phrase translator again and again.
 
-The difference matters most in real classrooms: a 90-minute seminar, a two-hour lecture, or a guest talk where you are seated near the back. Ekto is designed for long sessions up to 2 hours, distance speech capture, and saved transcript history, so the lecture does not disappear when class ends.
+The difference matters most in real classrooms: a 90-minute seminar, a two-hour lecture, or a guest talk where you are seated near the back. Ekto is designed for long sessions up to 2 hours, distance speech capture, and saved transcript history, so the text remains available for review when you save it. Sound quality and microphone placement still matter, even in a large lecture hall.
 
 If you are comparing tools, you can also read our guide to the [best live caption apps for lectures](/blog/top-5-best-live-caption-apps-for-lectures/).
+
+For a broader comparison of translation features, languages, and supported devices, see our guide to [live translation apps for iPhone](/blog/best-live-translation-apps-for-iphone/). Google also documents how to [transcribe and translate a lecture in Google Translate](https://support.google.com/translate/answer/9724492?co=GENIE.Platform%3DiOS&hl=en).
 
 ## Frequently Asked Questions
 
 ### Can Google Translate help with lectures?
 
-Google Translate can help with quick words and short phrases, but it is not ideal as your main tool for a full lecture. International students usually need continuous listening, real-time captions, live translation, and a saved transcript they can review afterward.
+Yes. Google Translate's Transcribe feature can translate a lecture or speech in near real time and save transcripts. Check availability for your language and app version. Compare the reading experience, note-taking workflow, and saved-text review with what you need during class.
 
 ### What is the best way to follow a lecture in another language?
 

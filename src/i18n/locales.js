@@ -1,4 +1,4 @@
-export const SITE_URL = "https://voicetranslate.app";
+export const SITE_URL = "https://www.voicetranslate.app";
 export const APP_STORE_URL = "https://apps.apple.com/app/id6740196773";
 
 export const locales = [

@@ -9,6 +9,26 @@ const built = existsSync("dist/index.html");
 const sitemapOrigin = "https://www.voicetranslate.app";
 const decode = (text) => text.replace(/&amp;/g, "&").replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">");
 
+test("every sitemap URL has a matching canonical and consistent host signals", { skip: !built && "Run npm run build first" }, () => {
+  const sitemap = readFileSync("dist/sitemap.xml", "utf8");
+  const urls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(([, url]) => url);
+  assert.ok(urls.length > locales.length);
+  for (const url of urls) {
+    const parsed = new URL(url);
+    assert.equal(parsed.origin, sitemapOrigin);
+    const head = readFileSync(`dist${parsed.pathname}index.html`, "utf8").split("<body>")[0];
+    const canonicals = [...head.matchAll(/<link\b(?=[^>]*\brel="canonical")(?=[^>]*\bhref="([^"]+)")[^>]*>/g)];
+    assert.equal(canonicals.length, 1, `${url}: expected exactly one canonical`);
+    assert.equal(canonicals[0][1], url, `${url}: canonical differs from sitemap`);
+    assert.doesNotMatch(head, /https:\/\/voicetranslate\.app(?:[\/"#?]|$)/, `${url}: inconsistent host in metadata`);
+    for (const match of head.matchAll(/<link\b(?=[^>]*\bhreflang=)(?=[^>]*\bhref="([^"]+)")[^>]*>/g)) {
+      const alternate = new URL(match[1]);
+      assert.equal(alternate.origin, sitemapOrigin);
+      assert.ok(existsSync(`dist${alternate.pathname}index.html`), `${url}: missing alternate ${alternate.href}`);
+    }
+  }
+});
+
 test("built locale pages contain complete visible content, SEO, working internal destinations and shared assets", { skip: !built && "Run npm run build first" }, () => {
   const sitemap = readFileSync("dist/sitemap.xml", "utf8");
   for (const locale of locales) {

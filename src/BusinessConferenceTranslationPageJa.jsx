@@ -1,5 +1,6 @@
 import appStoreButton from "./assets/downloadbtn.svg";
 import appIcon from "./assets/ekto.png";
+import { liveTranslationGuide } from "./content/live-translation-guide.js";
 
 const useCases = [
   "国際ビジネスカンファレンス",
@@ -75,7 +76,7 @@ function BusinessConferenceTranslationPageJa() {
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-blue-700 mb-2">
             Blog
           </p>
-          <p className="text-sm text-slate-500 mb-6">2026年7月更新</p>
+          <p className="text-sm text-slate-500 mb-6">2026年11月15日更新</p>
 
           <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-slate-900 mb-6">
             ビジネスカンファレンスで使うライブ翻訳: すべての講演を理解しやすく
@@ -123,6 +124,11 @@ function BusinessConferenceTranslationPageJa() {
                 <li key={benefit}>{benefit}</li>
               ))}
             </ul>
+            <p className="mt-5 text-lg leading-8 text-slate-700">
+              自分のiPhoneで講演を聞く場合は、{" "}
+              <a href={liveTranslationGuide.ja.href} className="font-semibold text-blue-700 underline underline-offset-4">iPhoneのリアルタイム翻訳アプリ比較ガイド</a>で、
+              対応言語、字幕の読みやすさ、講演後のテキスト確認方法を比較できます。
+            </p>
           </section>
 
           <section className="mb-12">
