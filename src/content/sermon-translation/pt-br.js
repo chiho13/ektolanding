@@ -1,0 +1,47 @@
+export default {
+  title: "Como compartilhar a tradução de sermões ao vivo com sua igreja",
+  description: "Compartilhe legendas e traduções do sermão por link ou código QR. Prepare o ekto Live Link para que a congregação acompanhe a leitura no próprio idioma.",
+  category: "Cultos e sermões",
+  intro: "Com o ekto Live Link, uma pessoa inicia as legendas ou a tradução em um iPhone, enquanto a congregação lê o texto no navegador. Compartilhe um link ou código QR antes do sermão. Membros e visitantes podem abrir o link no próprio celular sem baixar o ekto.",
+  beforeTitle: "O que preparar antes do culto",
+  before: [
+    ["Pergunte quais idiomas são necessários", "Escolha no ekto o idioma falado e os idiomas das legendas antes de compartilhar. Cada pessoa poderá escolher entre os idiomas daquela sessão. Pergunte aos membros e visitantes em qual idioma preferem ler."],
+    ["Deixe a configuração com um voluntário", "Para iniciar o Live Link, é preciso um iPhone com ekto e PRO. Peça a uma pessoa que cuide do celular, compartilhe o link e confira as legendas. Carregue o aparelho e teste a conexão com a internet antes do culto."],
+    ["Teste o áudio de quem vai pregar", "Coloque o iPhone onde consiga captar bem a voz. Leia um trecho curto do lugar onde o sermão será apresentado e confira as legendas em outro aparelho. No fundo da igreja, o celular pode captar mais a reverberação do ambiente do que a voz."],
+  ],
+  joiningTitle: "Ajude a congregação a acessar",
+  joining: [
+    "Inclua o link no aviso sobre o culto ou mostre o código QR em uma tela antes do sermão. Explique que basta abrir no navegador e escolher um dos idiomas disponíveis. Um voluntário pode ajudar quem estiver usando pela primeira vez.",
+    "As pessoas podem usar celular, tablet ou computador com navegador compatível e acesso à internet. Teste os aparelhos que elas pretendem usar. Sugira o modo silencioso e um tamanho de texto confortável para ler sem atrapalhar o culto.",
+  ],
+  termsTitle: "Confira nomes, referências bíblicas e termos usados na igreja",
+  terms: [
+    "Antes do culto, adicione nomes e termos frequentes às palavras personalizadas do ekto. Teste o nome de quem vai pregar, os lugares, os livros da Bíblia e o vocabulário da sua igreja. Mesmo com palavras personalizadas, o áudio precisa estar claro.",
+    "Peça a alguém que fale o idioma da tradução para ler um teste curto. As legendas e traduções podem conter erros. Deixe as citações bíblicas preparadas nas versões usadas pela congregação, principalmente quando as palavras exatas forem importantes para o sermão.",
+  ],
+  duringTitle: "Durante e depois do sermão",
+  during: [
+    "Comece a compartilhar antes do sermão e confira algumas frases de teste no aparelho de um participante. Verifique se os idiomas previstos estão disponíveis.",
+    "Mantenha o celular perto de quem fala e conectado à internet. Se outra pessoa falar de um ponto diferente da igreja, confira se a voz dela também está sendo captada.",
+    "Pare de compartilhar quando terminar a parte que deseja legendar. Pergunte a alguns leitores se o texto estava claro e quais nomes ou termos precisam de atenção na próxima vez.",
+  ],
+  limitsTitle: "Considere os limites da sessão",
+  limits: [
+    "Uma sessão padrão do Live Link dura até uma hora e aceita até 100 participantes. Quem inicia precisa de PRO. As pessoas que abrem o link não precisam instalar o ekto nem assinar um plano.",
+    "Todos precisam de acesso à internet. O Live Link compartilha legendas e traduções em texto, sem áudio traduzido nem vídeo. Para um culto mais longo, um público maior ou várias salas, fale conosco antes de organizar.",
+  ],
+  faqs: [
+    ["Todo mundo precisa de um iPhone?", "Não. Só quem inicia a sessão usa o ekto em um iPhone. A congregação pode ler em celulares, tablets ou computadores com um navegador compatível."],
+    ["Cada pessoa pode escolher o próprio idioma?", "Ela pode escolher entre os idiomas de legendas disponibilizados para aquela sessão. Selecione esses idiomas no ekto antes de começar a compartilhar."],
+    ["É possível ler legendas sem tradução?", "Sim. As legendas no idioma falado permitem ler o sermão enquanto se ouve. A tradução é para quem acompanha em outro idioma."],
+    ["E se o culto durar mais de uma hora?", "Planeje qual parte você quer compartilhar. As sessões padrão do Live Link duram até uma hora. Entre em contato antes do culto se precisar de mais tempo ou de uma configuração mais complexa."],
+  ],
+  setupTitle: "Crie seu Live Link",
+  setupText: "Nosso guia explica os controles do ekto, como compartilhar o código QR e como conferir a página dos participantes.",
+  setupLinkLabel: "Guia de configuração do Live Link (em inglês)",
+  organizerLinkLabel: "Live Link para organizadores (em inglês)",
+  cta: "Prepare o Live Link para o próximo culto",
+  ctaButton: "Baixe o ekto para iniciar um Live Link",
+  photoCredit: "Foto:",
+  photoAlt: "Congregação sentada em uma igreja durante um culto",
+};

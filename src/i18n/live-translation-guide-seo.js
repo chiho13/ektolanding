@@ -4,11 +4,11 @@ import { escapeHtml } from "./seo.js";
 export const GUIDE_SEO_MARKER = "<!-- live-translation-guide-seo -->";
 
 // `versions` lists every language version of the page ({ locale, href }), English first when it exists.
-export function addGuideSeo(html, guide, versions = liveTranslationGuides) {
+export function addGuideSeo(html, guide, versions = liveTranslationGuides, marker = GUIDE_SEO_MARKER) {
   const { locale, title, description, href } = guide;
   const fallback = versions.find((other) => other.locale.code === "en") ?? versions[0];
   const canonical = guideOrigin + href;
-  const image = `${guideOrigin}/opengraph.jpeg`;
+  const image = guide.image ? new URL(guide.image, guideOrigin).href : `${guideOrigin}/opengraph.jpeg`;
   const meta = (name, content, attribute = "name") =>
     `<meta ${attribute}="${name}" content="${escapeHtml(content)}" />`;
   const og = (name, content) => meta(`og:${name}`, content, "property");
@@ -54,5 +54,5 @@ export function addGuideSeo(html, guide, versions = liveTranslationGuides) {
     jsonLd(article),
     ...(faq ? [jsonLd(faq)] : []),
   ];
-  return html.replace(GUIDE_SEO_MARKER, () => tags.join("\n    "));
+  return html.replace(marker, () => tags.join("\n    "));
 }

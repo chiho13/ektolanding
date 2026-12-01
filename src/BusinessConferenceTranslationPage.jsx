@@ -165,7 +165,7 @@ function BusinessConferenceTranslationPage() {
             </p>
             <p className="mb-5 text-lg leading-8 text-slate-700">
               To offer shared captions, follow our{" "}
-              <a href="/for-event-organizers/" className="font-semibold text-blue-700 underline underline-offset-4">Live Link setup for event organizers</a>.
+              <a href="/share-live-captions/" className="font-semibold text-blue-700 underline underline-offset-4">Live Link setup guide</a>.
               Start the session in ekto and share a link or QR code so attendees
               can read in their browser. Each self-serve Live Link lasts up to one hour.
             </p>

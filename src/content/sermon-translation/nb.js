@@ -1,0 +1,47 @@
+export default {
+  title: "Slik får menigheten oversettelse av prekenen i sanntid",
+  description: "Del teksting og oversettelse av prekenen med en lenke eller QR-kode. Gjør klar ekto Live Link, slik at menigheten kan lese på sitt eget språk.",
+  category: "Gudstjenester",
+  intro: "Med ekto Live Link starter én person teksting eller oversettelse på en iPhone, mens menigheten leser i nettleseren. Del en lenke eller QR-kode før prekenen. Medlemmer og besøkende kan åpne den på sin egen telefon uten å laste ned ekto.",
+  beforeTitle: "Gjør klart før gudstjenesten",
+  before: [
+    ["Spør hvilke språk det er behov for", "Velg talespråket og språkene for tekstingen i ekto før du starter delingen. De som leser, kan velge mellom språkene du har lagt til i økten. Spør både faste deltakere og besøkende hvilket språk de ønsker å lese på."],
+    ["La én frivillig ta seg av oppsettet", "Den som starter Live Link, trenger en iPhone med ekto og PRO. Be én person om å betjene telefonen, dele lenken og følge med på tekstingen. Lad telefonen og test internettforbindelsen før gudstjenesten."],
+    ["Test lyden fra den som skal preke", "Plasser iPhonen der den fanger opp stemmen tydelig. Les et kort avsnitt fra stedet prekenen skal holdes, og kontroller tekstingen på en annen enhet. Bakerst i kirken kan telefonen fange opp mer romklang enn tale."],
+  ],
+  joiningTitle: "Hjelp menigheten med å åpne lenken",
+  joining: [
+    "Ta med lenken i meldingen om gudstjenesten, eller vis QR-koden på en skjerm før prekenen. Forklar at man åpner lenken i nettleseren og velger et av språkene som er tilgjengelige. La en frivillig hjelpe dem som prøver det for første gang.",
+    "Deltakerne kan bruke telefon, nettbrett eller datamaskin med en kompatibel nettleser og internettilgang. Test enhetene dere regner med å bruke. Foreslå lydløs modus og en behagelig tekststørrelse, slik at lesingen ikke forstyrrer gudstjenesten.",
+  ],
+  termsTitle: "Kontroller navn, bibelhenvisninger og kirkelige begreper",
+  terms: [
+    "Legg inn navn og uttrykk som går igjen, som egendefinerte ord i ekto før gudstjenesten. Test navnet på predikanten, stedsnavn, navn på bøker i Bibelen og ord dere bruker ofte i menigheten. Tydelig lyd er fortsatt viktig selv om ordene er lagt inn.",
+    "Be noen som snakker språket det oversettes til, om å lese en kort prøve. Teksting og oversettelse i sanntid kan inneholde feil. Ha bibelsitatene klare i oversettelsene menigheten bruker, særlig når den nøyaktige ordlyden er viktig for prekenen.",
+  ],
+  duringTitle: "Under og etter prekenen",
+  during: [
+    "Start delingen før prekenen og kontroller noen prøvesetninger på en deltakers enhet. Sjekk at de valgte språkene er tilgjengelige.",
+    "Hold telefonen nær den som snakker, og behold internettforbindelsen. Hvis noen tar ordet fra et annet sted i rommet, sjekk at den stemmen også fanges opp.",
+    "Stopp delingen når delen du vil tekste, er ferdig. Spør noen av dem som leste, om teksten var tydelig, og hvilke navn eller uttrykk dere bør se nærmere på neste gang.",
+  ],
+  limitsTitle: "Ta hensyn til øktens begrensninger",
+  limits: [
+    "En vanlig Live Link-økt varer i opptil én time, og opptil 100 personer kan lese med. Den som starter økten, trenger PRO. De som åpner lenken, trenger ikke å installere ekto eller abonnere.",
+    "Alle enhetene trenger internettilgang. Live Link deler teksting og oversatt tekst, ikke oversatt lyd eller video. Ta kontakt med oss på forhånd ved lengre gudstjenester, flere deltakere eller flere rom.",
+  ],
+  faqs: [
+    ["Må alle ha en iPhone?", "Nei. Bare den som starter økten, bruker ekto på en iPhone. Menigheten kan lese på telefoner, nettbrett eller datamaskiner med en kompatibel nettleser."],
+    ["Kan hver person velge sitt eget språk?", "De kan velge mellom tekstingsspråkene som er gjort tilgjengelige for økten. Velg disse språkene i ekto før delingen starter."],
+    ["Kan vi lese teksting uten oversettelse?", "Ja. Teksting på talespråket gjør det mulig å lese prekenen samtidig som man lytter. Oversettelse er for dem som følger på et annet språk."],
+    ["Hva om gudstjenesten varer lenger enn én time?", "Planlegg hvilken del dere vil dele. Vanlige Live Link-økter varer i opptil én time. Kontakt oss før gudstjenesten hvis dere trenger mer tid eller et mer omfattende oppsett."],
+  ],
+  setupTitle: "Opprett en Live Link",
+  setupText: "Veiledningen vår forklarer knappene i ekto, hvordan du deler QR-koden, og hvordan du sjekker visningen for deltakerne.",
+  setupLinkLabel: "Veiledning til Live Link (på engelsk)",
+  organizerLinkLabel: "Live Link for arrangører (på engelsk)",
+  cta: "Gjør klar Live Link til neste gudstjeneste",
+  ctaButton: "Last ned ekto for å starte en Live Link",
+  photoCredit: "Foto:",
+  photoAlt: "En menighet sitter i kirken under en gudstjeneste",
+};

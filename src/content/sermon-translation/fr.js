@@ -1,0 +1,47 @@
+export default {
+  title: "Proposer une traduction en direct des sermons dans votre église",
+  description: "Partagez les sous-titres et la traduction d’un sermon par lien ou code QR. Préparez ekto Live Link pour que chacun puisse lire dans sa langue.",
+  category: "Vie de l’église",
+  intro: "Avec ekto Live Link, une personne lance les sous-titres ou la traduction sur un iPhone, et les fidèles lisent le texte dans leur navigateur. Partagez un lien ou un code QR avant le sermon. Les membres de l’assemblée et les visiteurs peuvent l’ouvrir sur leur téléphone sans télécharger ekto.",
+  beforeTitle: "Se préparer avant le culte",
+  before: [
+    ["Demandez quelles langues sont nécessaires", "Choisissez dans ekto la langue parlée et les langues des sous-titres avant de lancer le partage. Les lecteurs choisissent parmi les langues de cette séance. Demandez aux habitués et aux visiteurs dans quelle langue ils souhaitent lire."],
+    ["Confiez la préparation à un bénévole", "La personne qui lance Live Link utilise un iPhone avec ekto et PRO. Désignez quelqu’un pour gérer le téléphone, partager le lien et vérifier les sous-titres. Chargez le téléphone et testez la connexion Internet avant le culte."],
+    ["Testez la voix du prédicateur", "Placez l’iPhone là où la voix s’entend clairement. Lisez un court passage à l’endroit prévu pour le sermon, puis vérifiez les sous-titres sur un autre appareil. Au fond de l’église, le téléphone risque de capter surtout la réverbération de la salle."],
+  ],
+  joiningTitle: "Aider les fidèles à se connecter",
+  joining: [
+    "Ajoutez le lien au message annonçant le culte ou affichez le code QR sur un écran avant le sermon. Expliquez qu’il suffit de l’ouvrir dans un navigateur, puis de choisir une langue disponible. Prévoyez un bénévole pour aider les personnes qui découvrent le système.",
+    "Les participants peuvent utiliser un téléphone, une tablette ou un ordinateur avec un navigateur compatible et une connexion Internet. Testez les appareils qu’ils comptent utiliser. Conseillez le mode silencieux et une taille de texte confortable pour lire sans perturber le culte.",
+  ],
+  termsTitle: "Vérifier les noms, les références bibliques et le vocabulaire",
+  terms: [
+    "Avant le culte, ajoutez les noms et termes fréquents aux mots personnalisés d’ekto. Testez le nom du prédicateur, les lieux, les livres de la Bible et les mots courants dans votre église. Une bonne prise de son reste nécessaire.",
+    "Demandez à une personne qui parle la langue de traduction de lire un court essai. Les sous-titres et traductions peuvent comporter des erreurs. Préparez les citations bibliques dans les traductions utilisées par votre assemblée, surtout si le sermon s’appuie sur leur formulation exacte.",
+  ],
+  duringTitle: "Pendant et après le sermon",
+  during: [
+    "Lancez le partage avant le sermon et vérifiez quelques phrases sur l’appareil d’un participant. Assurez-vous que les langues prévues sont disponibles.",
+    "Gardez l’iPhone près de la personne qui parle et connecté à Internet. Si quelqu’un intervient depuis un autre endroit, vérifiez que sa voix est aussi captée.",
+    "Arrêtez le partage à la fin de la partie à sous-titrer. Demandez à quelques lecteurs si le texte était clair et quels noms ou termes méritent d’être revus pour la prochaine fois.",
+  ],
+  limitsTitle: "Tenir compte des limites de la séance",
+  limits: [
+    "Une session Live Link standard dure jusqu’à une heure et accueille jusqu’à 100 personnes. La personne qui la lance a besoin de PRO. Les lecteurs n’ont ni à installer ekto ni à s’y abonner.",
+    "Tous les appareils doivent être connectés à Internet. Live Link partage du texte et des traductions, sans diffuser de voix traduite ni de vidéo. Pour un culte plus long, une assemblée plus nombreuse ou plusieurs salles, contactez-nous avant de vous organiser.",
+  ],
+  faqs: [
+    ["Tout le monde doit-il avoir un iPhone ?", "Non. Seule la personne qui lance la séance utilise ekto sur iPhone. Les fidèles peuvent lire sur un téléphone, une tablette ou un ordinateur avec un navigateur compatible."],
+    ["Chacun peut-il choisir sa langue ?", "Oui, parmi les langues de sous-titres prévues pour cette séance. Sélectionnez-les dans ekto avant de lancer le partage."],
+    ["Peut-on lire les sous-titres sans traduction ?", "Oui. Les sous-titres dans la langue parlée permettent de lire le sermon tout en l’écoutant. La traduction sert aux personnes qui le suivent dans une autre langue."],
+    ["Que faire si le culte dure plus d’une heure ?", "Déterminez quelle partie vous souhaitez partager. Les sessions Live Link standard durent jusqu’à une heure. Contactez-nous à l’avance si vous avez besoin d’une séance plus longue ou d’une organisation particulière."],
+  ],
+  setupTitle: "Créer votre Live Link",
+  setupText: "Notre guide explique les commandes d’ekto, le partage du code QR et la vérification de l’affichage des participants.",
+  setupLinkLabel: "Guide de configuration de Live Link (en anglais)",
+  organizerLinkLabel: "Live Link pour les organisateurs (en anglais)",
+  cta: "Préparez Live Link pour votre prochain culte",
+  ctaButton: "Télécharger ekto pour lancer un Live Link",
+  photoCredit: "Photo :",
+  photoAlt: "Des fidèles assis dans une église pendant un office",
+};

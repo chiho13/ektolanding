@@ -127,7 +127,7 @@ function DeafHardOfHearingCaptionsPage() {
             </ul>
             <p className="mt-5 text-lg leading-8 text-slate-700">
               Organizing a talk, workshop, or community event? See how to{" "}
-              <a href="/for-event-organizers/" className="font-semibold text-blue-700 underline underline-offset-4">share live captions with your audience using Live Link</a>,
+              <a href="/share-live-captions/" className="font-semibold text-blue-700 underline underline-offset-4">share live captions with your audience using Live Link</a>,
               so attendees can read on their own devices through a link or QR code.
             </p>
           </section>

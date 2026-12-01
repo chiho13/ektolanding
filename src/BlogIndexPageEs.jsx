@@ -1,5 +1,7 @@
 import appIcon from "./assets/ekto.png";
 import { liveTranslationGuide } from "./content/live-translation-guide.js";
+import FloatingCaptionsCard from "./FloatingCaptionsCard.jsx";
+import SermonTranslationCard from "./SermonTranslationCard.jsx";
 
 function BlogIndexPageEs() {
   const guide = liveTranslationGuide.es;
@@ -28,6 +30,8 @@ function BlogIndexPageEs() {
           <h1 className="mb-6 text-4xl font-bold leading-tight tracking-tight text-slate-900 md:text-5xl">Guías de traducción y subtítulos en vivo</h1>
           <p className="mb-12 max-w-3xl text-lg leading-8 text-slate-700">Consejos prácticos para entender conversaciones, clases y reuniones en otro idioma con subtítulos y traducción en tiempo real.</p>
 
+          <SermonTranslationCard locale="es" />
+          <FloatingCaptionsCard locale="es" />
           <article className="mb-6 rounded-2xl border border-slate-200 bg-white p-6 transition-shadow hover:shadow-lg">
             <p className="mb-3 text-sm font-semibold text-blue-700">{guide.category}</p>
             <h2 className="mb-3 text-2xl font-bold text-slate-900">

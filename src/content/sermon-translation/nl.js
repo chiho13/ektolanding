@@ -1,0 +1,47 @@
+export default {
+  title: "Zo deel je een live vertaling van de preek met je gemeente",
+  description: "Deel ondertitels en vertalingen van de preek via een link of QR-code. Bereid ekto Live Link voor, zodat de gemeente in de eigen taal kan meelezen.",
+  category: "Kerkdiensten",
+  intro: "Met ekto Live Link start één persoon ondertiteling of vertaling op een iPhone, terwijl de gemeente de tekst in de browser leest. Deel vóór de preek een link of QR-code. Gemeenteleden en bezoekers kunnen die op hun eigen telefoon openen zonder ekto te downloaden.",
+  beforeTitle: "Bereid de kerkdienst voor",
+  before: [
+    ["Vraag welke talen nodig zijn", "Kies in ekto de gesproken taal en de ondertiteltalen voordat je begint te delen. Lezers kunnen kiezen uit de talen die je voor de sessie hebt toegevoegd. Vraag vaste bezoekers en gasten in welke taal ze willen meelezen."],
+    ["Laat één vrijwilliger de bediening verzorgen", "Om Live Link te starten heb je een iPhone met ekto en PRO nodig. Vraag één persoon om de telefoon te bedienen, de link te delen en de ondertiteling te controleren. Laad de telefoon op en test de internetverbinding vóór de dienst."],
+    ["Test het geluid van de voorganger", "Zet de iPhone op een plek waar de stem duidelijk wordt opgevangen. Lees een kort stukje vanaf de plek waar de preek wordt gehouden en controleer de ondertiteling op een tweede apparaat. Achter in de kerk kan de telefoon meer galm dan spraak opvangen."],
+  ],
+  joiningTitle: "Help de gemeente de link te openen",
+  joining: [
+    "Neem de link op in het bericht over de kerkdienst of toon de QR-code vóór de preek op een scherm. Leg uit dat mensen de link in hun browser openen en een beschikbare ondertiteltaal kiezen. Laat een vrijwilliger helpen bij het eerste gebruik.",
+    "Deelnemers kunnen een telefoon, tablet of computer gebruiken met een geschikte browser en internettoegang. Test de apparaten die ze verwachten te gebruiken. Adviseer de stille stand en een prettig leesbare tekstgrootte, zodat het meelezen de dienst niet verstoort.",
+  ],
+  termsTitle: "Controleer namen, Bijbelverwijzingen en kerkelijke termen",
+  terms: [
+    "Voeg terugkerende namen en termen vóór de dienst toe aan de aangepaste woorden in ekto. Test de naam van de voorganger, plaatsnamen, Bijbelboeken en woorden die jullie gemeente vaak gebruikt. Ook met aangepaste woorden blijft duidelijk geluid nodig.",
+    "Vraag iemand die de doeltaal spreekt om een korte proef mee te lezen. Live ondertiteling en vertaling kunnen fouten bevatten. Houd Bijbelcitaten klaar in de vertalingen die jullie gemeente gebruikt, vooral als de precieze formulering belangrijk is voor de preek.",
+  ],
+  duringTitle: "Tijdens en na de preek",
+  during: [
+    "Begin vóór de preek met delen en controleer een paar testzinnen op het apparaat van een deelnemer. Kijk of de geplande ondertiteltalen beschikbaar zijn.",
+    "Houd de telefoon dicht bij de spreker en verbonden met internet. Spreekt iemand vanaf een andere plek in de ruimte, controleer dan of die stem ook wordt opgevangen.",
+    "Stop met delen als het onderdeel dat je wilt ondertitelen afgelopen is. Vraag een paar lezers of de tekst duidelijk was en welke namen of termen je voor de volgende keer moet nalopen.",
+  ],
+  limitsTitle: "Houd rekening met de sessielimieten",
+  limits: [
+    "Een standaard Live Link-sessie duurt maximaal één uur. Er kunnen maximaal 100 mensen tegelijk meelezen. Degene die de sessie start, heeft PRO nodig. Wie de link opent, hoeft ekto niet te installeren of een abonnement af te sluiten.",
+    "Alle apparaten hebben internettoegang nodig. Live Link deelt ondertitels en vertaalde tekst, geen vertaalde audio of video. Neem vooraf contact met ons op voor een langere dienst, meer deelnemers of meerdere ruimtes.",
+  ],
+  faqs: [
+    ["Heeft iedereen een iPhone nodig?", "Nee. Alleen degene die de sessie start, gebruikt ekto op een iPhone. De gemeente kan meelezen op telefoons, tablets of computers met een geschikte browser."],
+    ["Kan iedereen een eigen taal kiezen?", "Deelnemers kunnen kiezen uit de ondertiteltalen die voor die sessie beschikbaar zijn gemaakt. Selecteer de talen in ekto voordat het delen begint."],
+    ["Kunnen we ondertitels lezen zonder vertaling?", "Ja. Ondertitels in de gesproken taal maken het mogelijk om de preek te lezen terwijl je luistert. Vertaling is bedoeld voor mensen die de preek in een andere taal volgen."],
+    ["Wat als de dienst langer dan een uur duurt?", "Bepaal welk deel je wilt delen. Standaard Live Link-sessies duren maximaal één uur. Neem vóór de dienst contact met ons op als je meer tijd of een uitgebreidere opzet nodig hebt."],
+  ],
+  setupTitle: "Maak je Live Link aan",
+  setupText: "Onze handleiding legt de bediening van ekto uit, laat zien hoe je de QR-code deelt en hoe je de weergave voor deelnemers controleert.",
+  setupLinkLabel: "Live Link instellen (Engelstalige handleiding)",
+  organizerLinkLabel: "Live Link voor organisatoren (Engelstalig)",
+  cta: "Bereid Live Link voor op de volgende kerkdienst",
+  ctaButton: "Download ekto om een Live Link te starten",
+  photoCredit: "Foto:",
+  photoAlt: "Een gemeente zit in de kerk tijdens een dienst",
+};

@@ -1,8 +1,13 @@
 import appIcon from "./assets/ekto.png";
 import { liveTranslationGuide } from "./content/live-translation-guide.js";
 import { languagePairArticlesFor } from "./content/language-pair-articles.js";
+import { sermonArticle } from "./content/sermon-translation.js";
+
+import { floatingCaptionsArticle } from "./content/floating-captions.js";
 
 const articles = [
+  sermonArticle.ja,
+  floatingCaptionsArticle.ja,
   liveTranslationGuide.ja,
   ...languagePairArticlesFor("ja"),
   {

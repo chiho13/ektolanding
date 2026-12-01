@@ -8,13 +8,20 @@ import { getTranslation, getLocale, getArticlePath, getBlogPath } from "./i18n/i
 import { APP_STORE_URL, articleSlugs, getLocalUseCaseArticle } from "./i18n/locales.js";
 import { liveTranslationGuide } from "./content/live-translation-guide.js";
 import LanguageSelector from "./i18n/LanguageSelector.jsx";
+import { floatingCaptionsArticle } from "./content/floating-captions.js";
+import { liveLinkGuide } from "./content/live-link-guide.js";
+import { sermonArticle } from "./content/sermon-translation.js";
 
 function App({ locale = "en" }) {
   const currentLocale = getLocale(locale);
   const t = getTranslation(currentLocale.code);
   const articlePath = (slug) => getArticlePath(currentLocale.code, slug);
   const featuredGuide = liveTranslationGuide[currentLocale.code];
+  const floatingArticle = floatingCaptionsArticle[currentLocale.code];
   const footerArticles = [
+    sermonArticle[currentLocale.code],
+    ...(currentLocale.code === "en" ? [liveLinkGuide] : []),
+    floatingArticle,
     ...(featuredGuide ? [featuredGuide] : []),
     ...t.articles.slice(0, 3).map(([, title], index) => ({
       title,
@@ -23,7 +30,7 @@ function App({ locale = "en" }) {
   ];
   const useCases = t.useCases.map(([title, description], index) => ({
     title, description,
-    href: getLocalUseCaseArticle(currentLocale.code, index) ?? (index < 3 ? articlePath([articleSlugs[2], articleSlugs[1], articleSlugs[0]][index]) : undefined),
+    href: index === 3 ? sermonArticle[currentLocale.code].href : getLocalUseCaseArticle(currentLocale.code, index) ?? (index < 3 ? articlePath([articleSlugs[2], articleSlugs[1], articleSlugs[0]][index]) : undefined),
   }));
   const faqs = t.faqs.map(([question, answer]) => ({ question, answer }));
   const pricingPlans = t.plans.map(([name, cadence], index) => ({
@@ -320,6 +327,7 @@ function App({ locale = "en" }) {
               </div>
               <h3 className="text-xl font-semibold text-gray-900 mb-2">{t.features[1][0]}</h3>
               <p className="text-gray-700">{t.features[1][1]}</p>
+              <a href={floatingArticle.href} className="mt-4 inline-flex font-semibold text-blue-700 underline underline-offset-4">{t.learnMore}</a>
             </div>
 
             <div className="text-center p-8 backdrop-blur-xl bg-white/30 rounded-2xl border border-white/40 shadow-xl hover:bg-white/40 transition-all duration-300 ring-1 ring-white/20">

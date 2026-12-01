@@ -1,5 +1,6 @@
 import { liveTranslationGuides } from "./content/live-translation-guide.js";
 import { guideCopy } from "./content/live-translation-guide-copy.js";
+import { floatingCaptionsArticle } from "./content/floating-captions.js";
 
 function LiveTranslationGuidePage({ guide }) {
   const { locale } = guide;
@@ -84,6 +85,7 @@ function LiveTranslationGuidePage({ guide }) {
             <h2 className="text-2xl font-bold tracking-tight">{copy.adviceTitle}</h2>
             <p className="mt-3 leading-7 text-slate-700">{copy.advice}</p>
             <div className="mt-5 flex flex-wrap gap-x-5 gap-y-3 font-semibold text-blue-700">
+              <a href={floatingCaptionsArticle[locale.code].href} className="underline underline-offset-4">{floatingCaptionsArticle[locale.code].title}</a>
               <a href={guide.relatedPath} className="underline underline-offset-4">{copy.relatedLabel}</a>
               <a href={guide.blogPath} className="underline underline-offset-4">{copy.blogLabel}</a>
             </div>

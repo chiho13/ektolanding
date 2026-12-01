@@ -1,5 +1,7 @@
 import { renderToString } from "react-dom/server";
 import App from "./App.jsx";
+import FloatingCaptionsPage from "./FloatingCaptionsPage.jsx";
+import { floatingCaptionsArticles } from "./content/floating-captions.js";
 import BlogIndexPage from "./BlogIndexPage.jsx";
 import BlogArticlePage from "./BlogArticlePage.jsx";
 import ForeignLanguageLecturesPage from "./ForeignLanguageLecturesPage.jsx";
@@ -23,11 +25,15 @@ import LanguagePairArticlePage from "./LanguagePairArticlePage.jsx";
 import { languagePairArticles } from "./content/language-pair-articles.js";
 import LiveTranslationGuidePage from "./LiveTranslationGuidePage.jsx";
 import { liveTranslationGuides } from "./content/live-translation-guide.js";
+import LiveLinkGuidePage from "./LiveLinkGuidePage.jsx";
+import SermonTranslationPage from "./SermonTranslationPage.jsx";
+import { sermonArticles } from "./content/sermon-translation.js";
 
 // Maps each built HTML file (relative to dist/) to the component that should be
 // rendered into its <div id="root"> at build time. Keep this in sync with the
 // Rollup inputs in vite.config.js.
 const pages = [
+  ["share-live-captions/index.html", LiveLinkGuidePage],
   ["index.html", App],
   ["for-event-organizers/index.html", EventOrganizersPage],
   ["blog/index.html", BlogIndexPage],
@@ -52,6 +58,9 @@ const pages = [
 
 export function renderAll() {
   const out = {};
+  for (const article of sermonArticles) {
+    out[`${article.href.slice(1)}index.html`] = renderToString(<SermonTranslationPage article={article} />);
+  }
   for (const [htmlPath, Component] of pages) {
     out[htmlPath] = renderToString(<Component />);
   }
@@ -60,6 +69,9 @@ export function renderAll() {
   }
   for (const article of languagePairArticles) {
     out[`${article.href.slice(1)}index.html`] = renderToString(<LanguagePairArticlePage article={article} />);
+  }
+  for (const article of floatingCaptionsArticles) {
+    out[`${article.href.slice(1)}index.html`] = renderToString(<FloatingCaptionsPage article={article} />);
   }
   return out;
 }

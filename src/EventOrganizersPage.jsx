@@ -481,6 +481,9 @@ function EventOrganizersPage() {
                 })}
               </ol>
             </div>
+            <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-600">
+              Follow our <a href="/share-live-captions/" className="font-semibold text-blue-700 underline underline-offset-4">guide to sharing live captions by link or QR code</a> for the host setup, guest instructions and examples for tours, churches and conferences. For a service, read our <a href="/live-sermon-translation/" className="font-semibold text-blue-700 underline underline-offset-4">live sermon translation guide</a>.
+            </p>
           </div>
         </section>
 

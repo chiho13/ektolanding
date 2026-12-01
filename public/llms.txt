@@ -38,6 +38,8 @@ An attendee can start continuous translated captions on their own iPhone during 
 - Website: https://www.voicetranslate.app/
 - App Store: https://apps.apple.com/app/id6740196773
 - Blog: https://www.voicetranslate.app/blog/
+- Share live captions and translations by web link: https://www.voicetranslate.app/share-live-captions/
+- Live Link for event organisers: https://www.voicetranslate.app/for-event-organizers/
 - Best live translation apps for iPhone in 2027: https://www.voicetranslate.app/blog/best-live-translation-apps-for-iphone/
 - Korean blog: https://www.voicetranslate.app/ko/blog/
 - Spanish blog: https://www.voicetranslate.app/es/blog/
@@ -56,3 +58,37 @@ An attendee can start continuous translated captions on their own iPhone during 
 - Live translation for business conferences: https://www.voicetranslate.app/blog/live-translation-for-business-conferences/
 - Understanding lectures in a foreign language (Korean guide): https://www.voicetranslate.app/ko/blog/how-to-understand-lectures-in-a-foreign-language/
 - Best live caption apps for lectures: https://www.voicetranslate.app/blog/top-5-best-live-caption-apps-for-lectures/
+
+## Floating translated captions on iPhone
+
+- English: https://www.voicetranslate.app/floating-translated-captions-iphone/
+- Français: https://www.voicetranslate.app/fr/floating-translated-captions-iphone/
+- Español: https://www.voicetranslate.app/es/floating-translated-captions-iphone/
+- Italiano: https://www.voicetranslate.app/it/floating-translated-captions-iphone/
+- Deutsch: https://www.voicetranslate.app/de/floating-translated-captions-iphone/
+- Português (Brasil): https://www.voicetranslate.app/pt-br/floating-translated-captions-iphone/
+- Norsk bokmål: https://www.voicetranslate.app/nb/floating-translated-captions-iphone/
+- Svenska: https://www.voicetranslate.app/sv/floating-translated-captions-iphone/
+- Suomi: https://www.voicetranslate.app/fi/floating-translated-captions-iphone/
+- 한국어: https://www.voicetranslate.app/ko/floating-translated-captions-iphone/
+- 日本語: https://www.voicetranslate.app/ja/floating-translated-captions-iphone/
+- 简体中文: https://www.voicetranslate.app/zh-hans/floating-translated-captions-iphone/
+- Nederlands: https://www.voicetranslate.app/nl/floating-translated-captions-iphone/
+- Tiếng Việt: https://www.voicetranslate.app/vi/floating-translated-captions-iphone/
+
+## Live sermon translation for churches
+
+- English: https://www.voicetranslate.app/live-sermon-translation/
+- Français: https://www.voicetranslate.app/fr/live-sermon-translation/
+- Español: https://www.voicetranslate.app/es/live-sermon-translation/
+- Italiano: https://www.voicetranslate.app/it/live-sermon-translation/
+- Deutsch: https://www.voicetranslate.app/de/live-sermon-translation/
+- Português (Brasil): https://www.voicetranslate.app/pt-br/live-sermon-translation/
+- Norsk bokmål: https://www.voicetranslate.app/nb/live-sermon-translation/
+- Svenska: https://www.voicetranslate.app/sv/live-sermon-translation/
+- Suomi: https://www.voicetranslate.app/fi/live-sermon-translation/
+- 한국어: https://www.voicetranslate.app/ko/live-sermon-translation/
+- 日本語: https://www.voicetranslate.app/ja/live-sermon-translation/
+- 简体中文: https://www.voicetranslate.app/zh-hans/live-sermon-translation/
+- Nederlands: https://www.voicetranslate.app/nl/live-sermon-translation/
+- Tiếng Việt: https://www.voicetranslate.app/vi/live-sermon-translation/

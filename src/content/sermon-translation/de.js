@@ -1,0 +1,47 @@
+export default {
+  title: "So teilst du die Live-Übersetzung einer Predigt mit deiner Gemeinde",
+  description: "Teile Untertitel und Übersetzungen einer Predigt per Link oder QR-Code. Bereite ekto Live Link vor, damit die Gemeinde in ihrer Sprache mitlesen kann.",
+  category: "Gottesdienste",
+  intro: "Mit ekto Live Link startet eine Person Untertitel oder eine Übersetzung auf einem iPhone. Die Gemeinde liest den Text im Browser mit. Teile den Link oder QR-Code vor der Predigt. Gemeindemitglieder und Gäste können ihn auf ihrem eigenen Handy öffnen, ohne ekto herunterzuladen.",
+  beforeTitle: "Vorbereitungen für den Gottesdienst",
+  before: [
+    ["Frage nach den benötigten Sprachen", "Wähle in ekto die gesprochene Sprache und die Untertitelsprachen aus, bevor du die Übertragung startest. Die Teilnehmenden können zwischen diesen Sprachen wählen. Frage regelmäßige Besucher und Gäste, in welcher Sprache sie mitlesen möchten."],
+    ["Bestimme eine Person für die Technik", "Zum Starten von Live Link brauchst du ein iPhone mit ekto und PRO. Bitte eine ehrenamtliche Person, das Handy zu bedienen, den Link zu teilen und die Untertitel zu prüfen. Lade das Handy vorher auf und teste die Internetverbindung."],
+    ["Teste die Sprachaufnahme", "Platziere das iPhone so, dass es die Stimme gut aufnimmt. Lies einen kurzen Abschnitt von der Stelle aus vor, an der die Predigt gehalten wird, und prüfe die Untertitel auf einem zweiten Gerät. Hinten in der Kirche nimmt das Handy möglicherweise mehr Raumhall als Sprache auf."],
+  ],
+  joiningTitle: "Hilf der Gemeinde beim Öffnen des Links",
+  joining: [
+    "Füge den Link in die Nachricht zum Gottesdienst ein oder zeige den QR-Code vor der Predigt auf einem Bildschirm. Erkläre, dass man den Link im Browser öffnet und eine verfügbare Untertitelsprache auswählt. Eine helfende Person kann neue Teilnehmende unterstützen.",
+    "Zum Mitlesen eignen sich Handys, Tablets und Computer mit einem kompatiblen Browser und Internetzugang. Teste die Geräte, die verwendet werden sollen. Empfiehl den Lautlosmodus und eine gut lesbare Schriftgröße, damit das Lesen den Gottesdienst nicht stört.",
+  ],
+  termsTitle: "Prüfe Namen, Bibelstellen und kirchliche Begriffe",
+  terms: [
+    "Trage wiederkehrende Namen und Begriffe vor dem Gottesdienst als benutzerdefinierte Wörter in ekto ein. Teste den Namen der predigenden Person, Ortsnamen, biblische Bücher und typische Begriffe deiner Gemeinde. Auch mit diesen Einträgen bleibt eine klare Tonaufnahme wichtig.",
+    "Bitte jemanden, der die Zielsprache spricht, eine kurze Probe mitzulesen. Live-Untertitel und Übersetzungen können Fehler enthalten. Lege die Bibelzitate in den Übersetzungen bereit, die deine Gemeinde verwendet, besonders wenn es in der Predigt auf den genauen Wortlaut ankommt.",
+  ],
+  duringTitle: "Während und nach der Predigt",
+  during: [
+    "Starte die Übertragung vor der Predigt und prüfe einige Testsätze auf dem Gerät eines Teilnehmenden. Kontrolliere, ob die vorgesehenen Untertitelsprachen verfügbar sind.",
+    "Lass das iPhone nahe bei der sprechenden Person und halte die Internetverbindung aufrecht. Wenn jemand an einer anderen Stelle im Raum spricht, prüfe, ob auch diese Stimme aufgenommen wird.",
+    "Beende die Übertragung nach dem Abschnitt, den du untertiteln möchtest. Frage einige Leser, ob der Text verständlich war und welche Namen oder Begriffe du beim nächsten Mal genauer prüfen solltest.",
+  ],
+  limitsTitle: "Berücksichtige die Grenzen einer Sitzung",
+  limits: [
+    "Ein normaler Live Link dauert höchstens eine Stunde. Bis zu 100 Personen können mitlesen. Zum Starten ist PRO erforderlich. Wer den Zuschauerlink öffnet, muss ekto weder installieren noch abonnieren.",
+    "Alle Geräte benötigen Internetzugang. Live Link überträgt Untertitel und übersetzten Text, keine übersetzte Sprachausgabe oder Videos. Sprich bei längeren Gottesdiensten, größeren Gemeinden oder mehreren Räumen vorher mit uns über die Einrichtung.",
+  ],
+  faqs: [
+    ["Brauchen alle ein iPhone?", "Nein. Nur die Person, die die Sitzung startet, nutzt ekto auf einem iPhone. Die Gemeinde kann auf Handys, Tablets oder Computern mit einem kompatiblen Browser mitlesen."],
+    ["Kann jeder eine eigene Sprache wählen?", "Die Teilnehmenden können zwischen den Untertitelsprachen wählen, die für diese Sitzung bereitgestellt wurden. Wähle diese Sprachen vor dem Start in ekto aus."],
+    ["Sind Untertitel auch ohne Übersetzung möglich?", "Ja. Untertitel in der gesprochenen Sprache ermöglichen es, die Predigt gleichzeitig zu hören und mitzulesen. Eine Übersetzung ist für Menschen gedacht, die der Predigt in einer anderen Sprache folgen."],
+    ["Was ist, wenn der Gottesdienst länger als eine Stunde dauert?", "Plane, welchen Teil du teilen möchtest. Normale Live-Link-Sitzungen dauern bis zu einer Stunde. Kontaktiere uns vorher, wenn du mehr Zeit oder eine aufwendigere Einrichtung brauchst."],
+  ],
+  setupTitle: "Erstelle deinen Live Link",
+  setupText: "Unsere Anleitung erklärt die Bedienelemente in ekto, das Teilen des QR-Codes und die Kontrolle der Zuschaueransicht.",
+  setupLinkLabel: "Live-Link-Anleitung (auf Englisch)",
+  organizerLinkLabel: "Live Link für Veranstalter (auf Englisch)",
+  cta: "Bereite Live Link für den nächsten Gottesdienst vor",
+  ctaButton: "ekto herunterladen und einen Live Link starten",
+  photoCredit: "Foto:",
+  photoAlt: "Eine Gemeinde sitzt während eines Gottesdienstes in der Kirche",
+};

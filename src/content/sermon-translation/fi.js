@@ -1,0 +1,47 @@
+export default {
+  title: "Näin jaat saarnan reaaliaikaisen käännöksen seurakunnalle",
+  description: "Jaa saarnan tekstitys ja käännös linkillä tai QR-koodilla. Valmistele ekto Live Link, jotta seurakuntalaiset voivat lukea omalla kielellään.",
+  category: "Jumalanpalvelukset",
+  intro: "Ekto Live Linkissä yksi henkilö käynnistää tekstityksen tai käännöksen iPhonella, ja seurakuntalaiset lukevat tekstiä selaimessa. Jaa linkki tai QR-koodi ennen saarnaa. Sekä seurakunnan jäsenet että vierailijat voivat avata sen omalla puhelimellaan lataamatta ektoa.",
+  beforeTitle: "Valmistelut ennen jumalanpalvelusta",
+  before: [
+    ["Kysy, mitä kieliä tarvitaan", "Valitse ektossa puhuttu kieli ja tekstityskielet ennen jakamisen aloittamista. Lukijat voivat valita istuntoon lisäämistäsi kielistä. Kysy sekä vakituisilta kävijöiltä että vierailijoilta, millä kielellä he haluavat lukea."],
+    ["Anna valmistelut yhden vapaaehtoisen tehtäväksi", "Live Linkin käynnistämiseen tarvitaan iPhone, ekto ja PRO. Pyydä yhtä henkilöä huolehtimaan puhelimesta, jakamaan linkki ja seuraamaan tekstitystä. Lataa puhelin ja testaa internetyhteys ennen jumalanpalvelusta."],
+    ["Testaa saarnaajan ääni", "Sijoita iPhone niin, että se kuulee puhujan selvästi. Lue lyhyt katkelma saarnapaikalta ja tarkista tekstitys toisella laitteella. Kirkon takaosassa puhelin saattaa poimia enemmän huoneen kaikua kuin puhetta."],
+  ],
+  joiningTitle: "Auta seurakuntalaisia avaamaan linkki",
+  joining: [
+    "Lisää katselulinkki jumalanpalveluksesta kertovaan viestiin tai näytä QR-koodi näytöllä ennen saarnaa. Kerro, että linkki avataan selaimessa ja tekstityskieli valitaan saatavilla olevista vaihtoehdoista. Vapaaehtoinen voi auttaa ensimmäistä kertaa liittyviä.",
+    "Osallistujat voivat käyttää puhelinta, tablettia tai tietokonetta, jossa on yhteensopiva selain ja internetyhteys. Testaa laitteet, joita he aikovat käyttää. Suosittele äänetöntä tilaa ja sopivaa tekstikokoa, jotta lukeminen ei häiritse jumalanpalvelusta.",
+  ],
+  termsTitle: "Tarkista nimet, raamatunviitteet ja seurakunnan sanasto",
+  terms: [
+    "Lisää toistuvat nimet ja termit ekton omiin sanoihin ennen jumalanpalvelusta. Testaa saarnaajan nimi, paikannimet, Raamatun kirjojen nimet ja seurakunnassa usein käytettävät sanat. Selkeä ääni on tärkeää myös omia sanoja käytettäessä.",
+    "Pyydä käännöskieltä puhuvaa henkilöä lukemaan lyhyt näyte. Reaaliaikainen tekstitys ja käännökset voivat sisältää virheitä. Pidä raamatunlainaukset valmiina seurakunnan käyttämistä käännöksistä, etenkin jos saarna perustuu tarkkaan sanamuotoon.",
+  ],
+  duringTitle: "Saarnan aikana ja sen jälkeen",
+  during: [
+    "Aloita jakaminen ennen saarnaa ja tarkista muutama testilause osallistujan laitteella. Varmista, että suunnitellut tekstityskielet ovat saatavilla.",
+    "Pidä puhelin puhujan lähellä ja internetyhteys päällä. Jos joku puhuu toisesta kohdasta salia, tarkista, että myös hänen äänensä kuuluu tekstityksessä.",
+    "Lopeta jakaminen, kun tekstitettävä osuus päättyy. Kysy muutamalta lukijalta, oliko teksti selkeää ja mitä nimiä tai termejä kannattaa tarkistaa seuraavaa kertaa varten.",
+  ],
+  limitsTitle: "Huomioi istunnon rajat",
+  limits: [
+    "Tavallinen Live Link -istunto kestää enintään tunnin, ja sitä voi seurata enintään 100 henkilöä. Jakamisen aloittaja tarvitsee PRO-tilauksen. Katselulinkin avaajien ei tarvitse asentaa ektoa tai hankkia tilausta.",
+    "Kaikki laitteet tarvitsevat internetyhteyden. Live Link jakaa tekstitystä ja käännettyä tekstiä, ei käännettyä ääntä tai videota. Ota meihin yhteyttä etukäteen, jos jumalanpalvelus on pidempi, osallistujia on enemmän tai käytössä on useita tiloja.",
+  ],
+  faqs: [
+    ["Tarvitsevatko kaikki iPhonen?", "Eivät. Vain istunnon käynnistäjä käyttää ektoa iPhonella. Seurakuntalaiset voivat lukea puhelimella, tabletilla tai tietokoneella yhteensopivassa selaimessa."],
+    ["Voiko jokainen valita oman kielensä?", "Lukijat voivat valita istuntoon lisätyistä tekstityskielistä. Valitse kielet ektossa ennen jakamisen aloittamista."],
+    ["Voiko tekstitystä lukea ilman käännöstä?", "Kyllä. Puhutun kielen tekstityksen avulla saarnaa voi lukea samalla kun sitä kuuntelee. Käännös on niille, jotka seuraavat saarnaa toisella kielellä."],
+    ["Entä jos jumalanpalvelus kestää yli tunnin?", "Suunnittele, minkä osuuden haluat jakaa. Tavalliset Live Link -istunnot kestävät enintään tunnin. Ota yhteyttä ennen jumalanpalvelusta, jos tarvitset enemmän aikaa tai laajemman järjestelyn."],
+  ],
+  setupTitle: "Luo oma Live Link",
+  setupText: "Oppaassamme kerrotaan ekton painikkeista, QR-koodin jakamisesta ja osallistujan näkymän tarkistamisesta.",
+  setupLinkLabel: "Live Linkin käyttöönotto-opas (englanniksi)",
+  organizerLinkLabel: "Live Link tapahtumajärjestäjille (englanniksi)",
+  cta: "Valmistele Live Link seuraavaa jumalanpalvelusta varten",
+  ctaButton: "Lataa ekto ja käynnistä Live Link",
+  photoCredit: "Kuva:",
+  photoAlt: "Seurakuntalaisia istumassa kirkossa jumalanpalveluksen aikana",
+};

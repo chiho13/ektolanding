@@ -1,0 +1,47 @@
+export default {
+  title: "How to share live sermon translation with your congregation",
+  description: "Share live sermon captions and translations by link or QR code. Prepare ekto Live Link so your congregation can read along in their own language.",
+  category: "Church services",
+  intro: "With ekto Live Link, one person runs captions or translation on an iPhone while the congregation reads in a web browser. Share a link or QR code before the sermon. Members and visitors can open it on their own phones without downloading ekto.",
+  beforeTitle: "Prepare before the service",
+  before: [
+    ["Ask which languages people need", "Choose the spoken language and the caption languages in ekto before you start sharing. Viewers choose from the languages you include in that session. Ask regular attendees and visitors what they would like to read."],
+    ["Choose one volunteer to run it", "Use an iPhone with ekto and PRO to host the Live Link. Ask one person to handle the phone, share the link and check the captions. Charge the phone before the service and check the internet connection."],
+    ["Test the preacher’s audio", "Place the iPhone where it can hear the preacher clearly. Read a short passage from the place where the sermon will be given, then check the captions on a second device. At the back of the church, echoes can make speech harder to pick up."],
+  ],
+  joiningTitle: "Help the congregation join",
+  joining: [
+    "Put the viewer link in the service message or display the QR code on a screen before the sermon. Explain that people open it in a browser, then choose an available caption language. Keep a volunteer nearby to help anyone joining for the first time.",
+    "Guests can use a phone, tablet or computer with a compatible browser and internet access. Check the devices you expect people to bring. Suggest silent mode and a comfortable text size so they can read without disturbing the service.",
+  ],
+  termsTitle: "Check names, Bible references and church terminology",
+  terms: [
+    "Add recurring names and terms to ekto’s custom words before the service. Test the preacher’s name, place names, Bible book names and words used often in your church. Clear audio still matters when custom words are added.",
+    "Ask someone who speaks the target language to read a short sample. Live captions and translations can contain mistakes. Keep prepared Bible quotations available in the translations your congregation uses, especially when the exact wording matters to the sermon.",
+  ],
+  duringTitle: "During and after the sermon",
+  during: [
+    "Start sharing before the sermon begins and read a few test sentences on a guest device. Check that the right caption languages are available.",
+    "Keep the host phone near the speaker and connected to the internet. If another person speaks from elsewhere in the room, check that their voice is being picked up too.",
+    "Stop sharing when the part you want to caption is over. Ask a few readers whether the text was clear and which names or terms need attention next time.",
+  ],
+  limitsTitle: "Plan around the session limits",
+  limits: [
+    "A standard Live Link session lasts up to one hour and supports up to 100 viewers. The host needs PRO. People opening the viewer link do not need to install or subscribe to ekto.",
+    "Both the host and viewers need internet access. Live Link shares caption text and translations, not translated audio or video. For a longer service, a larger congregation or several rooms, discuss the setup with us beforehand.",
+  ],
+  faqs: [
+    ["Does everyone need an iPhone?", "No. The person hosting uses ekto on an iPhone. The congregation can read on phones, tablets or computers through a compatible browser."],
+    ["Can each person choose their own language?", "They can choose from the caption languages the host has made available for that session. Select those languages before sharing begins."],
+    ["Can members read captions without a translation?", "Yes. Use captions in the spoken language for people who want to read the sermon as they listen. Translation is for people following in another language."],
+    ["What if our service lasts longer than an hour?", "Plan for the part of the service you want to share. Standard Live Link sessions last up to one hour. Contact us before the service if you need a longer session or a more complex setup."],
+  ],
+  setupTitle: "Create your Live Link",
+  setupText: "Our setup guide explains the controls in ekto, sharing the QR code and checking the guest view.",
+  setupLinkLabel: "Live Link setup guide",
+  organizerLinkLabel: "Live Link for event organisers",
+  cta: "Set up Live Link for your next service",
+  ctaButton: "Download ekto to host a Live Link",
+  photoCredit: "Photo:",
+  photoAlt: "Congregation seated in a church during a service",
+};

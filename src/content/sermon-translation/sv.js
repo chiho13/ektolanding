@@ -1,0 +1,47 @@
+export default {
+  title: "Så får församlingen predikan översatt i realtid",
+  description: "Dela textning och översättning av predikan med en länk eller QR-kod. Förbered ekto Live Link så att församlingen kan läsa på sitt eget språk.",
+  category: "Gudstjänster",
+  intro: "Med ekto Live Link startar en person textning eller översättning på en iPhone, medan församlingen läser i webbläsaren. Dela en länk eller QR-kod före predikan. Medlemmar och besökare kan öppna den på sina egna telefoner utan att ladda ner ekto.",
+  beforeTitle: "Förbered inför gudstjänsten",
+  before: [
+    ["Fråga vilka språk som behövs", "Välj det talade språket och textningsspråken i ekto innan du börjar dela. De som läser kan välja bland språken du har lagt till för sessionen. Fråga både regelbundna deltagare och besökare vilket språk de vill läsa på."],
+    ["Låt en volontär sköta uppstarten", "Den som startar Live Link behöver en iPhone med ekto och PRO. Be en person att sköta telefonen, dela länken och kontrollera textningen. Ladda telefonen och testa internetanslutningen före gudstjänsten."],
+    ["Testa ljudet från den som ska predika", "Placera iPhonen där den fångar upp rösten tydligt. Läs ett kort stycke från platsen där predikan ska hållas och kontrollera textningen på en annan enhet. Längst bak i kyrkan kan telefonen fånga upp mer efterklang än tal."],
+  ],
+  joiningTitle: "Hjälp församlingen att öppna länken",
+  joining: [
+    "Lägg länken i meddelandet om gudstjänsten eller visa QR-koden på en skärm före predikan. Förklara att man öppnar den i webbläsaren och väljer ett av de tillgängliga språken. Låt en volontär hjälpa dem som provar för första gången.",
+    "Deltagarna kan använda telefon, surfplatta eller dator med en kompatibel webbläsare och internetanslutning. Testa de enheter som ska användas. Föreslå ljudlöst läge och en bekväm textstorlek så att läsningen inte stör gudstjänsten.",
+  ],
+  termsTitle: "Kontrollera namn, bibelhänvisningar och kyrkliga begrepp",
+  terms: [
+    "Lägg in återkommande namn och uttryck som egna ord i ekto före gudstjänsten. Testa predikantens namn, ortnamn, bibelböcker och ord som ofta används i församlingen. Tydligt ljud behövs fortfarande även när egna ord har lagts till.",
+    "Be någon som talar språket det översätts till att läsa ett kort prov. Textning och översättning i realtid kan innehålla fel. Ha bibelcitaten klara i de översättningar församlingen använder, särskilt när den exakta ordalydelsen är viktig för predikan.",
+  ],
+  duringTitle: "Under och efter predikan",
+  during: [
+    "Börja dela före predikan och kontrollera några testmeningar på en deltagares enhet. Se till att de valda språken finns tillgängliga.",
+    "Ha telefonen nära den som talar och behåll internetanslutningen. Om någon talar från en annan plats i rummet, kontrollera att även den rösten fångas upp.",
+    "Sluta dela när den del du vill texta är klar. Fråga några av dem som läste om texten var tydlig och vilka namn eller uttryck ni bör se över till nästa gång.",
+  ],
+  limitsTitle: "Planera utifrån sessionens gränser",
+  limits: [
+    "En vanlig Live Link-session varar i upp till en timme, och upp till 100 personer kan läsa med. Den som startar sessionen behöver PRO. De som öppnar länken behöver varken installera ekto eller teckna en prenumeration.",
+    "Alla enheter behöver internetanslutning. Live Link delar textning och översatt text, inte översatt ljud eller video. Kontakta oss i förväg för längre gudstjänster, fler deltagare eller flera rum.",
+  ],
+  faqs: [
+    ["Måste alla ha en iPhone?", "Nej. Bara den som startar sessionen använder ekto på en iPhone. Församlingen kan läsa på telefoner, surfplattor eller datorer med en kompatibel webbläsare."],
+    ["Kan varje person välja sitt eget språk?", "De kan välja bland de textningsspråk som har gjorts tillgängliga för sessionen. Välj språken i ekto innan delningen börjar."],
+    ["Går det att läsa textning utan översättning?", "Ja. Textning på det talade språket gör det möjligt att läsa predikan samtidigt som man lyssnar. Översättning är till för dem som följer på ett annat språk."],
+    ["Vad händer om gudstjänsten varar längre än en timme?", "Planera vilken del ni vill dela. Vanliga Live Link-sessioner varar i upp till en timme. Kontakta oss före gudstjänsten om ni behöver mer tid eller ett mer omfattande upplägg."],
+  ],
+  setupTitle: "Skapa din Live Link",
+  setupText: "Vår guide går igenom knapparna i ekto, hur du delar QR-koden och hur du kontrollerar deltagarnas vy.",
+  setupLinkLabel: "Guide till Live Link (på engelska)",
+  organizerLinkLabel: "Live Link för arrangörer (på engelska)",
+  cta: "Förbered Live Link inför nästa gudstjänst",
+  ctaButton: "Ladda ner ekto för att starta en Live Link",
+  photoCredit: "Foto:",
+  photoAlt: "En församling sitter i kyrkan under en gudstjänst",
+};

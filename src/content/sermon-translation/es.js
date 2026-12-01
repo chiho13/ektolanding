@@ -1,0 +1,47 @@
+export default {
+  title: "Cómo compartir la traducción de un sermón en directo con tu congregación",
+  description: "Comparte subtítulos y traducciones del sermón mediante un enlace o código QR. Prepara ekto Live Link para que la congregación pueda leer en su idioma.",
+  category: "Servicios religiosos",
+  intro: "Con ekto Live Link, una persona inicia los subtítulos o la traducción en un iPhone y la congregación lee el texto en el navegador. Comparte un enlace o código QR antes del sermón. Los miembros y visitantes pueden abrirlo en sus teléfonos sin descargar ekto.",
+  beforeTitle: "Qué preparar antes del servicio",
+  before: [
+    ["Pregunta qué idiomas hacen falta", "Elige en ekto el idioma hablado y los idiomas de los subtítulos antes de compartir. Cada persona podrá escoger entre los idiomas de esa sesión. Pregunta a los miembros habituales y a los visitantes en qué idioma prefieren leer."],
+    ["Asigna la preparación a un voluntario", "Para iniciar Live Link se necesita un iPhone con ekto y PRO. Encarga a una persona el teléfono, el enlace y la revisión de los subtítulos. Carga el teléfono y comprueba la conexión a Internet antes del servicio."],
+    ["Prueba el audio del predicador", "Coloca el iPhone donde capte bien la voz. Lee un pasaje breve desde el lugar donde se dará el sermón y revisa los subtítulos en otro dispositivo. Al fondo de la iglesia, el teléfono puede captar más el eco de la sala que la voz."],
+  ],
+  joiningTitle: "Ayuda a la congregación a abrir el enlace",
+  joining: [
+    "Incluye el enlace en el mensaje sobre el servicio o muestra el código QR en una pantalla antes del sermón. Explica que deben abrirlo en el navegador y elegir uno de los idiomas disponibles. Pide a un voluntario que ayude a quienes lo usen por primera vez.",
+    "Pueden entrar desde un teléfono, una tableta o un ordenador con un navegador compatible y conexión a Internet. Prueba los dispositivos que vayan a utilizar. Recomienda activar el modo silencioso y ajustar el tamaño del texto para leer sin interrumpir el servicio.",
+  ],
+  termsTitle: "Revisa los nombres, las referencias bíblicas y los términos de la iglesia",
+  terms: [
+    "Añade los nombres y términos frecuentes a las palabras personalizadas de ekto antes del servicio. Prueba el nombre del predicador, los lugares, los libros de la Biblia y el vocabulario de tu iglesia. Las palabras personalizadas también necesitan un audio claro.",
+    "Pide a alguien que hable el idioma de la traducción que lea una prueba breve. Los subtítulos y las traducciones pueden contener errores. Ten preparadas las citas bíblicas en las versiones que usa tu congregación, sobre todo cuando el sermón dependa de las palabras exactas.",
+  ],
+  duringTitle: "Durante y después del sermón",
+  during: [
+    "Empieza a compartir antes del sermón y comprueba unas frases de prueba en el dispositivo de un asistente. Revisa que estén disponibles los idiomas previstos.",
+    "Mantén el teléfono cerca de quien habla y conectado a Internet. Si otra persona interviene desde otro punto de la sala, comprueba que su voz también se capte.",
+    "Deja de compartir cuando termine la parte que quieres subtitular. Pregunta a algunos lectores si el texto se entendía y qué nombres o términos conviene revisar para la próxima vez.",
+  ],
+  limitsTitle: "Ten en cuenta los límites de la sesión",
+  limits: [
+    "Una sesión estándar de Live Link dura hasta una hora y admite hasta 100 personas. Quien la inicia necesita PRO. Quienes abren el enlace no tienen que instalar ekto ni suscribirse.",
+    "Todos necesitan conexión a Internet. Live Link comparte texto y traducciones, sin audio traducido ni vídeo. Para un servicio más largo, una congregación mayor o varias salas, consulta con nosotros antes de organizarlo.",
+  ],
+  faqs: [
+    ["¿Todo el mundo necesita un iPhone?", "No. Solo quien inicia la sesión usa ekto en un iPhone. Los demás pueden leer desde teléfonos, tabletas u ordenadores con un navegador compatible."],
+    ["¿Cada persona puede elegir su idioma?", "Puede elegir entre los idiomas de subtítulos que se hayan incluido en esa sesión. Selecciónalos en ekto antes de empezar a compartir."],
+    ["¿Se pueden leer subtítulos sin traducción?", "Sí. Los subtítulos en el idioma hablado permiten leer el sermón mientras se escucha. La traducción sirve para seguirlo en otro idioma."],
+    ["¿Qué ocurre si el servicio dura más de una hora?", "Decide qué parte quieres compartir. Las sesiones estándar de Live Link duran hasta una hora. Ponte en contacto con nosotros antes del servicio si necesitas más tiempo o una configuración más compleja."],
+  ],
+  setupTitle: "Crea tu Live Link",
+  setupText: "Nuestra guía explica los controles de ekto, cómo compartir el código QR y cómo comprobar lo que ven los asistentes.",
+  setupLinkLabel: "Guía de configuración de Live Link (en inglés)",
+  organizerLinkLabel: "Live Link para organizadores (en inglés)",
+  cta: "Prepara Live Link para tu próximo servicio",
+  ctaButton: "Descarga ekto para iniciar un Live Link",
+  photoCredit: "Foto:",
+  photoAlt: "Congregación sentada en una iglesia durante un servicio religioso",
+};

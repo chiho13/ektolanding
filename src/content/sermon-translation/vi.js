@@ -1,0 +1,47 @@
+export default {
+  title: "Cách chia sẻ bản dịch trực tiếp của bài giảng với cộng đoàn",
+  description: "Chia sẻ phụ đề và bản dịch bài giảng qua đường liên kết hoặc mã QR. Chuẩn bị ekto Live Link để mọi người có thể đọc bằng ngôn ngữ của mình.",
+  category: "Sinh hoạt nhà thờ",
+  intro: "Với ekto Live Link, một người bật phụ đề hoặc bản dịch trên iPhone, còn cộng đoàn đọc nội dung trong trình duyệt. Chia sẻ đường liên kết hoặc mã QR trước bài giảng. Thành viên và khách tham dự có thể mở trên điện thoại của mình mà không cần tải ekto.",
+  beforeTitle: "Chuẩn bị trước buổi lễ",
+  before: [
+    ["Hỏi mọi người cần ngôn ngữ nào", "Chọn ngôn ngữ được nói và các ngôn ngữ phụ đề trong ekto trước khi chia sẻ. Người đọc có thể chọn trong số các ngôn ngữ bạn đã thêm vào phiên đó. Hãy hỏi cả những người tham dự thường xuyên lẫn khách mới xem họ muốn đọc bằng ngôn ngữ nào."],
+    ["Giao việc thiết lập cho một người phụ trách", "Để bắt đầu Live Link, cần có iPhone với ekto và PRO. Nhờ một người phụ trách điện thoại, chia sẻ liên kết và kiểm tra phụ đề. Sạc điện thoại và thử kết nối Internet trước buổi lễ."],
+    ["Thử âm thanh của người giảng", "Đặt iPhone ở nơi thu rõ giọng nói. Đọc một đoạn ngắn từ vị trí sẽ giảng, rồi kiểm tra phụ đề trên thiết bị khác. Điện thoại đặt cuối nhà thờ có thể thu nhiều tiếng vang hơn tiếng nói."],
+  ],
+  joiningTitle: "Hướng dẫn cộng đoàn mở liên kết",
+  joining: [
+    "Đưa liên kết xem phụ đề vào thông báo buổi lễ hoặc chiếu mã QR lên màn hình trước bài giảng. Giải thích rằng mọi người chỉ cần mở trong trình duyệt rồi chọn một ngôn ngữ phụ đề có sẵn. Cử người hỗ trợ những ai dùng lần đầu.",
+    "Người tham dự có thể dùng điện thoại, máy tính bảng hoặc máy tính với trình duyệt tương thích và kết nối Internet. Thử trước các thiết bị dự định sử dụng. Gợi ý bật chế độ im lặng và chọn cỡ chữ dễ đọc để không làm gián đoạn buổi lễ.",
+  ],
+  termsTitle: "Kiểm tra tên riêng, dẫn chiếu Kinh Thánh và thuật ngữ",
+  terms: [
+    "Trước buổi lễ, thêm tên và thuật ngữ thường gặp vào danh sách từ tùy chỉnh của ekto. Thử tên người giảng, địa danh, tên các sách trong Kinh Thánh và những từ cộng đoàn thường dùng. Dù đã thêm từ tùy chỉnh, âm thanh vẫn cần rõ ràng.",
+    "Nhờ người biết ngôn ngữ được dịch sang đọc một đoạn thử ngắn. Phụ đề và bản dịch trực tiếp có thể có lỗi. Chuẩn bị sẵn các trích đoạn theo bản Kinh Thánh cộng đoàn thường dùng, nhất là khi bài giảng cần phân tích chính xác từng câu chữ.",
+  ],
+  duringTitle: "Trong và sau bài giảng",
+  during: [
+    "Bắt đầu chia sẻ trước bài giảng và kiểm tra vài câu thử trên thiết bị của một người tham dự. Xác nhận rằng các ngôn ngữ phụ đề cần dùng đều có sẵn.",
+    "Giữ điện thoại gần người nói và duy trì kết nối Internet. Nếu có người phát biểu từ vị trí khác trong phòng, kiểm tra xem giọng nói của họ có được thu rõ không.",
+    "Dừng chia sẻ khi phần cần phụ đề kết thúc. Hỏi một vài người đọc xem nội dung có rõ không và những tên hay thuật ngữ nào cần kiểm tra lại cho lần sau.",
+  ],
+  limitsTitle: "Lưu ý giới hạn của phiên",
+  limits: [
+    "Một phiên Live Link thông thường kéo dài tối đa một giờ và cho phép tối đa 100 người theo dõi. Người bắt đầu phiên cần PRO. Người mở liên kết không cần cài ekto hay đăng ký thuê bao.",
+    "Tất cả thiết bị đều cần kết nối Internet. Live Link chia sẻ phụ đề và bản dịch dạng văn bản, không truyền giọng đọc bản dịch hay video. Hãy liên hệ trước nếu buổi lễ dài hơn, có nhiều người tham dự hơn hoặc diễn ra ở nhiều phòng.",
+  ],
+  faqs: [
+    ["Mọi người đều cần iPhone phải không?", "Không. Chỉ người bắt đầu phiên mới dùng ekto trên iPhone. Cộng đoàn có thể đọc trên điện thoại, máy tính bảng hoặc máy tính có trình duyệt tương thích."],
+    ["Mỗi người có thể chọn ngôn ngữ riêng không?", "Họ có thể chọn trong số các ngôn ngữ phụ đề được cung cấp cho phiên đó. Hãy chọn các ngôn ngữ này trong ekto trước khi bắt đầu chia sẻ."],
+    ["Có thể đọc phụ đề mà không dịch không?", "Có. Phụ đề bằng ngôn ngữ đang được nói giúp mọi người vừa nghe vừa đọc bài giảng. Bản dịch dành cho những người theo dõi bằng ngôn ngữ khác."],
+    ["Nếu buổi lễ kéo dài hơn một giờ thì sao?", "Hãy xác định phần nào bạn muốn chia sẻ. Các phiên Live Link thông thường kéo dài tối đa một giờ. Liên hệ trước buổi lễ nếu cần thêm thời gian hoặc cách thiết lập phức tạp hơn."],
+  ],
+  setupTitle: "Tạo Live Link",
+  setupText: "Hướng dẫn của chúng tôi giải thích các nút điều khiển trong ekto, cách chia sẻ mã QR và cách kiểm tra trang mà người tham dự nhìn thấy.",
+  setupLinkLabel: "Hướng dẫn thiết lập Live Link (tiếng Anh)",
+  organizerLinkLabel: "Live Link dành cho ban tổ chức (tiếng Anh)",
+  cta: "Chuẩn bị Live Link cho buổi lễ tiếp theo",
+  ctaButton: "Tải ekto để bắt đầu Live Link",
+  photoCredit: "Ảnh:",
+  photoAlt: "Cộng đoàn ngồi trong nhà thờ trong một buổi lễ",
+};

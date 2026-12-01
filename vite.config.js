@@ -6,9 +6,13 @@ import { fileURLToPath } from "node:url";
 import { getLocaleFromPath, isLandingPath } from "./src/i18n/locales.js";
 import { liveTranslationGuides } from "./src/content/live-translation-guide.js";
 import { languagePairArticles } from "./src/content/language-pair-articles.js";
+import { floatingCaptionsArticles, FLOATING_CAPTIONS_SEO_MARKER, validateFloatingCaptionsCopy } from "./src/content/floating-captions.js";
 import { addGuideSeo, GUIDE_SEO_MARKER } from "./src/i18n/live-translation-guide-seo.js";
 import { localizeHtml } from "./src/i18n/seo.js";
 import { validateTranslations } from "./src/i18n/translations.js";
+import { articleRouteRedirects } from "./scripts/article-route-redirects.js";
+import { liveLinkGuide, LIVE_LINK_SEO_MARKER } from "./src/content/live-link-guide.js";
+import { sermonArticles, SERMON_SEO_MARKER, validateSermonTranslations } from "./src/content/sermon-translation.js";
 
 const rootDir = fileURLToPath(new URL(".", import.meta.url));
 
@@ -16,9 +20,10 @@ const rootDir = fileURLToPath(new URL(".", import.meta.url));
 export default defineConfig({
   plugins: [
     react(), tailwindcss(),
+    articleRouteRedirects([...floatingCaptionsArticles, liveLinkGuide, ...sermonArticles]),
     {
       name: "landing-localization",
-      buildStart() { validateTranslations(); },
+      buildStart() { validateTranslations(); validateFloatingCaptionsCopy(); validateSermonTranslations(); },
       transformIndexHtml(html, context) {
         const pathname = (context.originalUrl || context.path).split("?")[0];
         return isLandingPath(pathname) ? localizeHtml(html, getLocaleFromPath(pathname).code) : html;
@@ -27,6 +32,21 @@ export default defineConfig({
     {
       name: "live-translation-guide-seo",
       transformIndexHtml(html, context) {
+        if (html.includes(SERMON_SEO_MARKER)) {
+          const pathname = (context.originalUrl || context.path).split("?")[0].replace(/index\.html$/, "").replace(/\/?$/, "/");
+          const article = sermonArticles.find(({ href }) => href === pathname);
+          if (!article) throw new Error(`Missing sermon article for ${pathname}`);
+          return addGuideSeo(html, article, sermonArticles, SERMON_SEO_MARKER);
+        }
+        if (html.includes(LIVE_LINK_SEO_MARKER)) {
+          return addGuideSeo(html, liveLinkGuide, [liveLinkGuide], LIVE_LINK_SEO_MARKER);
+        }
+        if (html.includes(FLOATING_CAPTIONS_SEO_MARKER)) {
+          const pathname = (context.originalUrl || context.path).split("?")[0].replace(/index\.html$/, "").replace(/\/?$/, "/");
+          const article = floatingCaptionsArticles.find(({ href }) => href === pathname);
+          if (!article) throw new Error(`Missing floating captions article for ${pathname}`);
+          return addGuideSeo(html, article, floatingCaptionsArticles, FLOATING_CAPTIONS_SEO_MARKER);
+        }
         if (!html.includes(GUIDE_SEO_MARKER)) return html;
         const pathname = (context.originalUrl || context.path).split("?")[0].replace(/index\.html$/, "");
         const matches = ({ href }) => href === pathname || href === `${pathname}/`;
@@ -41,6 +61,15 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
+        ...Object.fromEntries(sermonArticles.map(({ href, locale }) => [
+          `sermonTranslation-${locale.code}`,
+          resolve(rootDir, `${href.slice(1)}index.html`),
+        ])),
+        liveLinkGuide: resolve(rootDir, "share-live-captions/index.html"),
+        ...Object.fromEntries(floatingCaptionsArticles.map(({ href, locale }) => [
+          `floatingCaptions-${locale.code}`,
+          resolve(rootDir, `${href.slice(1)}index.html`),
+        ])),
         ...Object.fromEntries(liveTranslationGuides.map(({ href, locale }) => [
           `liveTranslationGuide-${locale.code}`,
           resolve(rootDir, `${href.slice(1)}index.html`),
