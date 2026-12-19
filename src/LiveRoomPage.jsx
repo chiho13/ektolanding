@@ -3,6 +3,7 @@ import { createPortal } from "react-dom";
 import { ChevronDown, Maximize2, Minimize2, PictureInPicture2, QrCode, Share2, X } from "lucide-react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import appIcon from "./assets/ekto.png";
+import { createLiveRoomWebMCP } from "./liveRoomWebMCP.js";
 import {
   DEFAULT_LIVE_APPEARANCE,
   advanceAudienceCaptionPresentation,
@@ -1445,6 +1446,7 @@ function LiveRoomPage() {
       return undefined;
     }
 
+    const webMCP = createLiveRoomWebMCP();
     shouldReconnectRef.current = true;
 
     function scheduleReconnect(delay) {
@@ -1531,6 +1533,7 @@ function LiveRoomPage() {
         }
       });
 
+      webMCP.attachSocket(socket);
       return socket;
     }
 
@@ -1796,6 +1799,7 @@ function LiveRoomPage() {
       const activeSocket = socketRef.current || socket;
       socketRef.current = null;
       activeSocket?.close();
+      webMCP.dispose();
     };
   }, [applyRoomStatus, code]);
 
