@@ -6,10 +6,12 @@ import { createServer, preview } from "vite";
 import { floatingCaptionsArticles } from "../src/content/floating-captions.js";
 import { escapeHtml } from "../src/i18n/seo.js";
 import { liveLinkGuide } from "../src/content/live-link-guide.js";
+import { lectureGuides } from "../src/content/lecture-guides.js"
 import { sermonArticles } from "../src/content/sermon-translation.js";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 const articles = [
+  ...lectureGuides.map(article => ({ ...article, intro: article.copy.intro, entry: "/src/lecture-guide.jsx" })),
   ...sermonArticles.map(article => ({ ...article, intro: article.copy.intro, entry: "/src/sermon-translation.jsx" })),
   ...floatingCaptionsArticles.map(article => ({ ...article, intro: article.copy.intro, entry: "/src/floating-captions.jsx" })),
   { ...liveLinkGuide, intro: liveLinkGuide.intro[0], entry: "/src/live-link-guide.jsx" },

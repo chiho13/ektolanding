@@ -12,6 +12,7 @@ import { localizeHtml } from "./src/i18n/seo.js";
 import { validateTranslations } from "./src/i18n/translations.js";
 import { articleRouteRedirects } from "./scripts/article-route-redirects.js";
 import { liveLinkGuide, LIVE_LINK_SEO_MARKER } from "./src/content/live-link-guide.js";
+import { lectureGuides, LECTURE_SEO_MARKER } from "./src/content/lecture-guides.js"
 import { sermonArticles, SERMON_SEO_MARKER, validateSermonTranslations } from "./src/content/sermon-translation.js";
 
 const rootDir = fileURLToPath(new URL(".", import.meta.url));
@@ -20,7 +21,7 @@ const rootDir = fileURLToPath(new URL(".", import.meta.url));
 export default defineConfig({
   plugins: [
     react(), tailwindcss(),
-    articleRouteRedirects([...floatingCaptionsArticles, liveLinkGuide, ...sermonArticles]),
+    articleRouteRedirects([...floatingCaptionsArticles, liveLinkGuide, ...sermonArticles, ...lectureGuides]),
     {
       name: "landing-localization",
       buildStart() { validateTranslations(); validateFloatingCaptionsCopy(); validateSermonTranslations(); },
@@ -32,6 +33,12 @@ export default defineConfig({
     {
       name: "live-translation-guide-seo",
       transformIndexHtml(html, context) {
+        if (html.includes(LECTURE_SEO_MARKER)) {
+          const pathname = (context.originalUrl || context.path).split("?")[0].replace(/index\.html$/, "").replace(/\/?$/, "/")
+          const article = lectureGuides.find(({ href }) => href === pathname)
+          if (!article) throw new Error(`Missing lecture guide for ${pathname}`)
+          return addGuideSeo(html, article, lectureGuides, LECTURE_SEO_MARKER)
+        }
         if (html.includes(SERMON_SEO_MARKER)) {
           const pathname = (context.originalUrl || context.path).split("?")[0].replace(/index\.html$/, "").replace(/\/?$/, "/");
           const article = sermonArticles.find(({ href }) => href === pathname);
@@ -61,6 +68,10 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
+        ...Object.fromEntries(lectureGuides.map(({ href, locale }) => [
+          `lectureGuide-${locale.code}`,
+          resolve(rootDir, `${href.slice(1)}index.html`),
+        ])),
         ...Object.fromEntries(sermonArticles.map(({ href, locale }) => [
           `sermonTranslation-${locale.code}`,
           resolve(rootDir, `${href.slice(1)}index.html`),

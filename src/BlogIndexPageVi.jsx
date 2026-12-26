@@ -1,11 +1,13 @@
 import { BlogHeaderVi } from "./BlogLayoutVi.jsx";
 import { liveTranslationGuide } from "./content/live-translation-guide.js";
 import { languagePairArticlesFor } from "./content/language-pair-articles.js";
+import { lectureGuide } from "./content/lecture-guide-list.js"
 import { sermonArticle } from "./content/sermon-translation.js";
 
 import { floatingCaptionsArticle } from "./content/floating-captions.js";
 
 const articles = [
+  lectureGuide.vi,
   sermonArticle.vi,
   floatingCaptionsArticle.vi,
   liveTranslationGuide.vi,

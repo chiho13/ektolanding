@@ -10,6 +10,7 @@ import { liveTranslationGuide } from "./content/live-translation-guide.js";
 import LanguageSelector from "./i18n/LanguageSelector.jsx";
 import { floatingCaptionsArticle } from "./content/floating-captions.js";
 import { liveLinkGuide } from "./content/live-link-guide.js";
+import { lectureGuide } from "./content/lecture-guide-list.js"
 import { sermonArticle } from "./content/sermon-translation.js";
 
 function App({ locale = "en" }) {
@@ -19,6 +20,7 @@ function App({ locale = "en" }) {
   const featuredGuide = liveTranslationGuide[currentLocale.code];
   const floatingArticle = floatingCaptionsArticle[currentLocale.code];
   const footerArticles = [
+    ...(lectureGuide[currentLocale.code] ? [lectureGuide[currentLocale.code]] : []),
     sermonArticle[currentLocale.code],
     ...(currentLocale.code === "en" ? [liveLinkGuide] : []),
     floatingArticle,

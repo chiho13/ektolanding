@@ -26,6 +26,8 @@ import { languagePairArticles } from "./content/language-pair-articles.js";
 import LiveTranslationGuidePage from "./LiveTranslationGuidePage.jsx";
 import { liveTranslationGuides } from "./content/live-translation-guide.js";
 import LiveLinkGuidePage from "./LiveLinkGuidePage.jsx";
+import LectureGuidePage from "./LectureGuidePage.jsx"
+import { lectureGuides } from "./content/lecture-guides.js"
 import SermonTranslationPage from "./SermonTranslationPage.jsx";
 import { sermonArticles } from "./content/sermon-translation.js";
 
@@ -58,6 +60,10 @@ const pages = [
 
 export function renderAll() {
   const out = {};
+  for (const article of lectureGuides) {
+    out[`${article.href.slice(1)}index.html`] = renderToString(<LectureGuidePage article={article} />)
+  }
+
   for (const article of sermonArticles) {
     out[`${article.href.slice(1)}index.html`] = renderToString(<SermonTranslationPage article={article} />);
   }
